@@ -63,15 +63,6 @@
     "date": "2026-12-01"
   },
   {
-    "id": "i661333",
-    "cat": "international",
-    "important": false,
-    "title": "《两京十五日》幕后的幕后曝光",
-    "summary": "【百度热搜】《两京十五日》幕后的幕后曝光",
-    "source": "百度热搜",
-    "date": "2026-12-01"
-  },
-  {
     "id": "i93de1e",
     "cat": "international",
     "important": false,
@@ -81,75 +72,84 @@
     "date": "2026-12-01"
   },
   {
-    "id": "ie89c73",
+    "id": "ie2fb53",
     "cat": "international",
     "important": false,
-    "title": "宇树王兴兴：当前芯片产能远远不够",
-    "summary": "【百度热搜】宇树王兴兴：当前芯片产能远远不够",
+    "title": "苹果还在高刷 国产手机屏开冲超高刷",
+    "summary": "【百度热搜】苹果还在高刷 国产手机屏开冲超高刷",
     "source": "百度热搜",
     "date": "2026-12-01"
   },
   {
-    "id": "t2289e0",
+    "id": "ieb77d6",
+    "cat": "international",
+    "important": false,
+    "title": "最强厄尔尼诺如何影响今冬",
+    "summary": "【百度热搜】最强厄尔尼诺如何影响今冬",
+    "source": "百度热搜",
+    "date": "2026-12-01"
+  },
+  {
+    "id": "t00fb3e",
     "cat": "tech",
     "important": true,
-    "title": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
-    "summary": "【IT之家】新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
-    "source": "IT之家",
+    "title": "深圳华强北见闻：中国每年淘汰的4亿部手机，如何到非洲和南亚“重获新生”",
+    "summary": "【DW.com】深圳华强北见闻：中国每年淘汰的4亿部手机，如何到非洲和南亚“重获新生”",
+    "source": "DW.com",
     "date": "2026-12-01"
   },
   {
-    "id": "t760d64",
+    "id": "t98bba4",
     "cat": "tech",
     "important": false,
-    "title": "6899 元起，华为擎云 HM650/g 商用办公鸿蒙台式电脑正式开售",
-    "summary": "【IT之家】6899 元起，华为擎云 HM650/g 商用办公鸿蒙台式电脑正式开售",
-    "source": "IT之家",
+    "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+    "summary": "【爱范儿】早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+    "source": "爱范儿",
     "date": "2026-12-01"
   },
   {
-    "id": "t845582",
+    "id": "ta4298c",
     "cat": "tech",
     "important": false,
-    "title": "联想拯救者游戏台式机现身，搭载 Z990“Nova Lake”主板",
-    "summary": "【IT之家】联想拯救者游戏台式机现身，搭载 Z990“Nova Lake”主板",
-    "source": "IT之家",
+    "title": "市场押2027年底前再辞任背：黄仁勋人回去了 英伟达的话语权回不去了！",
+    "summary": "【驱动之家】市场押2027年底前再辞任背：黄仁勋人回去了 英伟达的话语权回不去了！",
+    "source": "驱动之家",
     "date": "2026-12-01"
   },
   {
-    "id": "tf7ff52",
+    "id": "tb8be72",
     "cat": "tech",
     "important": false,
-    "title": "第 96 条蔚来加电风景线“云南茶马古道”贯通，今年目标 100 条",
-    "summary": "【IT之家】第 96 条蔚来加电风景线“云南茶马古道”贯通，今年目标 100 条",
-    "source": "IT之家",
+    "title": "黄仁勋周二起就中国获取英伟达先进芯片接受美国国会质询",
+    "summary": "【RFI】黄仁勋周二起就中国获取英伟达先进芯片接受美国国会质询",
+    "source": "RFI",
     "date": "2026-12-01"
   },
   {
-    "id": "f4feda8",
+    "id": "f2a58f2",
     "cat": "finance",
     "important": true,
-    "title": "36氪2026年度价值IP名册重磅发布",
-    "summary": "【36氪】36氪2026年度价值IP名册重磅发布",
-    "source": "36氪",
+    "title": "韩国股市大涨意味着什么 超跌反弹还是口头干预？",
+    "summary": "【中华网】韩国股市大涨意味着什么 超跌反弹还是口头干预？",
+    "source": "中华网",
     "date": "2026-12-01"
   },
   {
-    "id": "fabcc6d",
+    "id": "f2ee3ff",
     "cat": "finance",
     "important": false,
-    "title": "单年下线破百万台，图达通构筑物理AI“感知基座”",
-    "summary": "【36氪】单年下线破百万台，图达通构筑物理AI“感知基座”",
-    "source": "36氪",
+    "title": "中国罕见公开喊“国家队”救市 市场读到了什么信号？A股反弹能持续吗？",
+    "summary": "【DW.com】中国罕见公开喊“国家队”救市 市场读到了什么信号？A股反弹能持续吗？",
+    "source": "DW.com",
     "date": "2026-12-01"
   },
   {
-    "id": "fedad06",
+    "id": "f329a0e",
     "cat": "finance",
     "important": false,
-    "title": "《杀戮尖塔》制作人：与中国玩家的沟通，我们做得还不好",
-    "summary": "【36氪】《杀戮尖塔》制作人：与中国玩家的沟通，我们做得还不好",
-    "source": "36氪",
+    "title": "新华鲜报丨2026中国企业500强揭晓 创新驱动发展更显著",
+    "summary": "【新华网】新华鲜报丨2026中国企业500强揭晓 创新驱动发展更显著",
+    "source": "新华网",
     "date": "2026-12-01"
   }
 ]
