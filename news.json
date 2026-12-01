@@ -54,20 +54,20 @@
     "date": "2026-12-02"
   },
   {
-    "id": "i4d6321",
+    "id": "i2da6de",
     "cat": "international",
     "important": true,
-    "title": "35岁保时捷女销冠再夺第一",
-    "summary": "【百度热搜】35岁保时捷女销冠再夺第一",
+    "title": "国少门将心态崩了",
+    "summary": "【百度热搜】国少门将心态崩了",
     "source": "百度热搜",
     "date": "2026-12-02"
   },
   {
-    "id": "i70dcfd",
+    "id": "i85bae4",
     "cat": "international",
     "important": false,
-    "title": "苹果彻底告别刘海屏",
-    "summary": "【百度热搜】苹果彻底告别刘海屏",
+    "title": "配料表仅有“蜂蜜”的才是真蜂蜜",
+    "summary": "【百度热搜】配料表仅有“蜂蜜”的才是真蜂蜜",
     "source": "百度热搜",
     "date": "2026-12-02"
   },
@@ -99,20 +99,20 @@
     "date": "2026-12-02"
   },
   {
+    "id": "t59a68d",
+    "cat": "tech",
+    "important": false,
+    "title": "GTA6：与黑客同行 | 玩家说法 S2 Vol.0",
+    "summary": "【机核GCORES】GTA6：与黑客同行 | 玩家说法 S2 Vol.0",
+    "source": "机核GCORES",
+    "date": "2026-12-02"
+  },
+  {
     "id": "t6d5129",
     "cat": "tech",
     "important": false,
     "title": "RTX 6090稳了！英伟达下一代显卡阵容曝光：一口气连发4款",
     "summary": "【驱动之家】RTX 6090稳了！英伟达下一代显卡阵容曝光：一口气连发4款",
-    "source": "驱动之家",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "t708cdf",
-    "cat": "tech",
-    "important": false,
-    "title": "华为阔直板首次支持3D人脸识别：阔版Mate已在路上",
-    "summary": "【驱动之家】华为阔直板首次支持3D人脸识别：阔版Mate已在路上",
     "source": "驱动之家",
     "date": "2026-12-02"
   },
@@ -126,30 +126,30 @@
     "date": "2026-12-02"
   },
   {
-    "id": "f8e8324",
+    "id": "f5d29e6",
     "cat": "finance",
     "important": true,
+    "title": "低硫燃料油夜盘涨超4%",
+    "summary": "【Sohu】低硫燃料油夜盘涨超4%",
+    "source": "Sohu",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "f8e8324",
+    "cat": "finance",
+    "important": false,
     "title": "日经指数收涨0.47% 美股走高利好AI板块",
     "summary": "【共同网】日经指数收涨0.47% 美股走高利好AI板块",
     "source": "共同网",
     "date": "2026-12-02"
   },
   {
-    "id": "fe59a65",
+    "id": "fb1bf4a",
     "cat": "finance",
     "important": false,
-    "title": "出口管制落地首日，宇树盘中跌9%：腿式机器人“红线”划在哪？",
-    "summary": "【https://www.caiwennews.com/】出口管制落地首日，宇树盘中跌9%：腿式机器人“红线”划在哪？",
-    "source": "https://www.caiwennews.com/",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "fec2d97",
-    "cat": "finance",
-    "important": false,
-    "title": "港股恒指连涨后回调，内房股逆势爆发融创一度飙涨37%引关注",
-    "summary": "【凤凰网】港股恒指连涨后回调，内房股逆势爆发融创一度飙涨37%引关注",
-    "source": "凤凰网",
+    "title": "美股三大期指小幅走高 黄仁勋被质询前英伟达走强 | 今夜看点",
+    "summary": "【财联社】美股三大期指小幅走高 黄仁勋被质询前英伟达走强 | 今夜看点",
+    "source": "财联社",
     "date": "2026-12-02"
   }
 ]
