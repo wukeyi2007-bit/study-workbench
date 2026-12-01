@@ -54,20 +54,11 @@
     "date": "2026-12-02"
   },
   {
-    "id": "i2da6de",
+    "id": "i70dcfd",
     "cat": "international",
     "important": true,
-    "title": "国少门将心态崩了",
-    "summary": "【百度热搜】国少门将心态崩了",
-    "source": "百度热搜",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "i85bae4",
-    "cat": "international",
-    "important": false,
-    "title": "配料表仅有“蜂蜜”的才是真蜂蜜",
-    "summary": "【百度热搜】配料表仅有“蜂蜜”的才是真蜂蜜",
+    "title": "苹果彻底告别刘海屏",
+    "summary": "【百度热搜】苹果彻底告别刘海屏",
     "source": "百度热搜",
     "date": "2026-12-02"
   },
@@ -77,6 +68,15 @@
     "important": false,
     "title": "U17国足2比4不敌塞尔维亚 无缘16强",
     "summary": "【百度热搜】U17国足2比4不敌塞尔维亚 无缘16强",
+    "source": "百度热搜",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "ibbccb0",
+    "cat": "international",
+    "important": false,
+    "title": "香港突发劫案 约200只劳力士手表被抢",
+    "summary": "【百度热搜】香港突发劫案 约200只劳力士手表被抢",
     "source": "百度热搜",
     "date": "2026-12-02"
   },
@@ -99,15 +99,6 @@
     "date": "2026-12-02"
   },
   {
-    "id": "t59a68d",
-    "cat": "tech",
-    "important": false,
-    "title": "GTA6：与黑客同行 | 玩家说法 S2 Vol.0",
-    "summary": "【机核GCORES】GTA6：与黑客同行 | 玩家说法 S2 Vol.0",
-    "source": "机核GCORES",
-    "date": "2026-12-02"
-  },
-  {
     "id": "t6d5129",
     "cat": "tech",
     "important": false,
@@ -126,30 +117,39 @@
     "date": "2026-12-02"
   },
   {
-    "id": "f5d29e6",
+    "id": "tdf0088",
+    "cat": "tech",
+    "important": false,
+    "title": "中国对部分腿式机器人实施出口管制 宇树科技股价大跌",
+    "summary": "【联合早报】中国对部分腿式机器人实施出口管制 宇树科技股价大跌",
+    "source": "联合早报",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "f3e0e16",
     "cat": "finance",
     "important": true,
-    "title": "低硫燃料油夜盘涨超4%",
-    "summary": "【Sohu】低硫燃料油夜盘涨超4%",
-    "source": "Sohu",
+    "title": "纽约股市三大股指1日显著上涨",
+    "summary": "【新华网】纽约股市三大股指1日显著上涨",
+    "source": "新华网",
     "date": "2026-12-02"
   },
   {
-    "id": "f8e8324",
+    "id": "fa481c3",
     "cat": "finance",
     "important": false,
-    "title": "日经指数收涨0.47% 美股走高利好AI板块",
-    "summary": "【共同网】日经指数收涨0.47% 美股走高利好AI板块",
-    "source": "共同网",
+    "title": "国际油价11月暴跌近21% 供应过剩预期加剧",
+    "summary": "【中华网】国际油价11月暴跌近21% 供应过剩预期加剧",
+    "source": "中华网",
     "date": "2026-12-02"
   },
   {
-    "id": "fb1bf4a",
+    "id": "fd84637",
     "cat": "finance",
     "important": false,
-    "title": "美股三大期指小幅走高 黄仁勋被质询前英伟达走强 | 今夜看点",
-    "summary": "【财联社】美股三大期指小幅走高 黄仁勋被质询前英伟达走强 | 今夜看点",
-    "source": "财联社",
+    "title": "在岸人民币兑美元较周一夜盘收盘跌104点",
+    "summary": "【同花顺】在岸人民币兑美元较周一夜盘收盘跌104点",
+    "source": "同花顺",
     "date": "2026-12-02"
   }
 ]
