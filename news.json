@@ -63,6 +63,15 @@
     "date": "2026-12-03"
   },
   {
+    "id": "i579afb",
+    "cat": "international",
+    "important": false,
+    "title": "男子发“确诊艾滋15年”被健身房退卡",
+    "summary": "【百度热搜】男子发“确诊艾滋15年”被健身房退卡",
+    "source": "百度热搜",
+    "date": "2026-12-03"
+  },
+  {
     "id": "i5a2c0c",
     "cat": "international",
     "important": false,
@@ -77,15 +86,6 @@
     "important": false,
     "title": "国产取暖小家电在西班牙火了",
     "summary": "【百度热搜】国产取暖小家电在西班牙火了",
-    "source": "百度热搜",
-    "date": "2026-12-03"
-  },
-  {
-    "id": "if50746",
-    "cat": "international",
-    "important": false,
-    "title": "中办、国办：中小学生每天一节体育课",
-    "summary": "【百度热搜】中办、国办：中小学生每天一节体育课",
     "source": "百度热搜",
     "date": "2026-12-03"
   },
@@ -126,30 +126,30 @@
     "date": "2026-12-03"
   },
   {
-    "id": "fa94a55",
+    "id": "f3afda8",
     "cat": "finance",
     "important": true,
-    "title": "美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责",
-    "summary": "【DW.com】美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责",
-    "source": "DW.com",
+    "title": "股神巴菲特逝世，苹果美国官网首页全屏悼念",
+    "summary": "【IT之家】股神巴菲特逝世，苹果美国官网首页全屏悼念",
+    "source": "IT之家",
     "date": "2026-12-03"
   },
   {
-    "id": "fdf6ecd",
+    "id": "f0baae9",
     "cat": "finance",
     "important": false,
-    "title": "000158百万封单，五连板！DeepSeek重磅官宣，华为算力概念火了（附名单）",
-    "summary": "【证券时报网】000158百万封单，五连板！DeepSeek重磅官宣，华为算力概念火了（附名单）",
-    "source": "证券时报网",
+    "title": "国会议员质询：芯片卖给谁？黄仁勋多次回答不知道",
+    "summary": "【RFI】国会议员质询：芯片卖给谁？黄仁勋多次回答不知道",
+    "source": "RFI",
     "date": "2026-12-03"
   },
   {
-    "id": "fe5bf1c",
+    "id": "fe16a1b",
     "cat": "finance",
     "important": false,
-    "title": "国内商品期货夜盘开盘多数上涨 沪锡涨超2%",
-    "summary": "【凤凰网】国内商品期货夜盘开盘多数上涨 沪锡涨超2%",
-    "source": "凤凰网",
+    "title": "伦敦股市2日上涨",
+    "summary": "【新华网客户端】伦敦股市2日上涨",
+    "source": "新华网客户端",
     "date": "2026-12-03"
   }
 ]
