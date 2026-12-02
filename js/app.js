@@ -662,6 +662,15 @@ const Utils = {
     return Math.ceil((target - now) / (1000 * 60 * 60 * 24));
   },
 
+  // 本周一的日期（YYYY-MM-DD），「本周」统计按自然周算
+  weekStart() {
+    const now = new Date();
+    const dow = now.getDay(); // 0=周日
+    const offset = dow === 0 ? -6 : 1 - dow;
+    const mon = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset);
+    return mon.getFullYear() + "-" + String(mon.getMonth() + 1).padStart(2, "0") + "-" + String(mon.getDate()).padStart(2, "0");
+  },
+
   shuffle(arr) {
     const a = [...arr];
     for (let i = a.length - 1; i > 0; i--) {
@@ -1304,9 +1313,9 @@ function renderTodayOverview() {
 
   // 健身：按「本周练了几天」算进度，一周三练 → 每练一天 +33%
   ensureTraining();
+  const weekStartStr = Utils.weekStart();
   const trainingWeekLogs = ((state.training && state.training.logs) || []).filter(function (l) {
-    const ago = -Utils.daysUntil(l.date);
-    return ago >= 0 && ago < 7;
+    return l.date && l.date >= weekStartStr && l.date <= today;
   });
   const trainingWeekDays = new Set(trainingWeekLogs.map(function (l) { return l.date; })).size;
   const trainingPct = Math.min(100, Math.round((trainingWeekDays / 3) * 100));
@@ -5797,11 +5806,13 @@ function renderTraining() {
   const logs = state.training.logs.slice().sort(function (a, b) {
     return String(b.date || "").localeCompare(String(a.date || ""));
   });
+  const weekStartStr = Utils.weekStart();
+  const todayStr = Utils.today();
   const weekLogs = logs.filter(function (l) {
-    const ago = -Utils.daysUntil(l.date);
-    return ago >= 0 && ago < 7;
+    return l.date && l.date >= weekStartStr && l.date <= todayStr;
   });
-  const weekCount = weekLogs.length;
+  // 只算「练了几天」，同一天多练几次也只算一次
+  const weekCount = new Set(weekLogs.map(function (l) { return l.date; })).size;
   const weekVolume = weekLogs.reduce(function (s, l) { return s + trainingVolume(l); }, 0);
 
   const partCount = {};
