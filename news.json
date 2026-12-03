@@ -1,37 +1,19 @@
 [
   {
-    "id": "d0aeb8c",
+    "id": "d0f4981",
     "cat": "domestic",
     "important": true,
-    "title": "沈晓明被查",
-    "summary": "【百度热搜】沈晓明被查",
+    "title": "多所高校宣布调整外语学院",
+    "summary": "【百度热搜】多所高校宣布调整外语学院",
     "source": "百度热搜",
     "date": "2026-12-03"
   },
   {
-    "id": "d3c6e44",
+    "id": "d595777",
     "cat": "domestic",
     "important": true,
-    "title": "50亿“诈骗”案宣判 金龙鱼：坚决不认",
-    "summary": "【百度热搜】50亿“诈骗”案宣判 金龙鱼：坚决不认",
-    "source": "百度热搜",
-    "date": "2026-12-03"
-  },
-  {
-    "id": "d3e9b2e",
-    "cat": "domestic",
-    "important": false,
-    "title": "杭州女子48元租到58平廉租房",
-    "summary": "【百度热搜】杭州女子48元租到58平廉租房",
-    "source": "百度热搜",
-    "date": "2026-12-03"
-  },
-  {
-    "id": "d525fce",
-    "cat": "domestic",
-    "important": false,
-    "title": "华为超6.1万名员工工资升一等",
-    "summary": "【百度热搜】华为超6.1万名员工工资升一等",
+    "title": "秦始皇陵有新发现",
+    "summary": "【百度热搜】秦始皇陵有新发现",
     "source": "百度热搜",
     "date": "2026-12-03"
   },
@@ -45,6 +27,15 @@
     "date": "2026-12-03"
   },
   {
+    "id": "d5f15dc",
+    "cat": "domestic",
+    "important": false,
+    "title": "金正恩访问天津 夜游海河",
+    "summary": "【百度热搜】金正恩访问天津 夜游海河",
+    "source": "百度热搜",
+    "date": "2026-12-03"
+  },
+  {
     "id": "d8a0b72",
     "cat": "domestic",
     "important": false,
@@ -54,66 +45,66 @@
     "date": "2026-12-03"
   },
   {
-    "id": "i09d999",
+    "id": "ddd0f1c",
+    "cat": "domestic",
+    "important": false,
+    "title": "DeepSeek交出国产芯片最需要的命脉",
+    "summary": "【百度热搜】DeepSeek交出国产芯片最需要的命脉",
+    "source": "百度热搜",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "i10e911",
     "cat": "international",
     "important": true,
-    "title": "“谢娜盗图”引热议 摄影师致歉",
-    "summary": "【百度热搜】“谢娜盗图”引热议 摄影师致歉",
+    "title": "月起薪达1.8万元！这类人才急缺",
+    "summary": "【百度热搜】月起薪达1.8万元！这类人才急缺",
     "source": "百度热搜",
     "date": "2026-12-03"
   },
   {
-    "id": "i579afb",
+    "id": "i79e2a8",
     "cat": "international",
     "important": false,
-    "title": "男子发“确诊艾滋15年”被健身房退卡",
-    "summary": "【百度热搜】男子发“确诊艾滋15年”被健身房退卡",
+    "title": "人形机器兵首次亮相",
+    "summary": "【百度热搜】人形机器兵首次亮相",
     "source": "百度热搜",
     "date": "2026-12-03"
   },
   {
-    "id": "i5a2c0c",
+    "id": "i814278",
     "cat": "international",
     "important": false,
-    "title": "中国“机器狼群”亮相珠海航展",
-    "summary": "【百度热搜】中国“机器狼群”亮相珠海航展",
+    "title": "1.5亿美元成本 皮特新片票房扑街",
+    "summary": "【百度热搜】1.5亿美元成本 皮特新片票房扑街",
     "source": "百度热搜",
     "date": "2026-12-03"
   },
   {
-    "id": "i5e51c3",
+    "id": "i91f9c6",
     "cat": "international",
     "important": false,
-    "title": "国产取暖小家电在西班牙火了",
-    "summary": "【百度热搜】国产取暖小家电在西班牙火了",
+    "title": "爆冷击败塞尔比！常冰玉首进英锦赛8强",
+    "summary": "【百度热搜】爆冷击败塞尔比！常冰玉首进英锦赛8强",
     "source": "百度热搜",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "t07feb0",
+    "cat": "tech",
+    "important": true,
+    "title": "腾讯、阿里和字节正将原定于采购英伟达产品的部分预算转向国产方案",
+    "summary": "【RFI】腾讯、阿里和字节正将原定于采购英伟达产品的部分预算转向国产方案",
+    "source": "RFI",
     "date": "2026-12-03"
   },
   {
     "id": "t1321ce",
     "cat": "tech",
-    "important": true,
+    "important": false,
     "title": "对华芯片走私警报频发，英伟达多次无视危险信号",
     "summary": "【纽约时报中文网】对华芯片走私警报频发，英伟达多次无视危险信号",
     "source": "纽约时报中文网",
-    "date": "2026-12-03"
-  },
-  {
-    "id": "t5bdf35",
-    "cat": "tech",
-    "important": false,
-    "title": "英伟达先进芯片流入与黄乐有关联的中国公司",
-    "summary": "【纽约时报中文网】英伟达先进芯片流入与黄乐有关联的中国公司",
-    "source": "纽约时报中文网",
-    "date": "2026-12-03"
-  },
-  {
-    "id": "t6b8a12",
-    "cat": "tech",
-    "important": false,
-    "title": "Kimi前工程师唐飞虎因争议言论离职 转投Anthropic",
-    "summary": "【联合早报】Kimi前工程师唐飞虎因争议言论离职 转投Anthropic",
-    "source": "联合早报",
     "date": "2026-12-03"
   },
   {
@@ -126,30 +117,39 @@
     "date": "2026-12-03"
   },
   {
-    "id": "f3afda8",
+    "id": "tec029f",
+    "cat": "tech",
+    "important": false,
+    "title": "特朗普家族与英伟达的关系引发质疑和批评",
+    "summary": "【纽约时报中文网】特朗普家族与英伟达的关系引发质疑和批评",
+    "source": "纽约时报中文网",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "f5494d3",
     "cat": "finance",
     "important": true,
-    "title": "股神巴菲特逝世，苹果美国官网首页全屏悼念",
-    "summary": "【IT之家】股神巴菲特逝世，苹果美国官网首页全屏悼念",
-    "source": "IT之家",
+    "title": "当前中国经济问答③｜新动能该如何壮大成势？",
+    "summary": "【新华网】当前中国经济问答③｜新动能该如何壮大成势？",
+    "source": "新华网",
     "date": "2026-12-03"
   },
   {
-    "id": "f0baae9",
+    "id": "f56c210",
     "cat": "finance",
     "important": false,
-    "title": "国会议员质询：芯片卖给谁？黄仁勋多次回答不知道",
-    "summary": "【RFI】国会议员质询：芯片卖给谁？黄仁勋多次回答不知道",
-    "source": "RFI",
+    "title": "英国股市涨约1.3%，时隔九个月再创收盘历史新高",
+    "summary": "【凤凰网】英国股市涨约1.3%，时隔九个月再创收盘历史新高",
+    "source": "凤凰网",
     "date": "2026-12-03"
   },
   {
-    "id": "fe16a1b",
+    "id": "fa94a55",
     "cat": "finance",
     "important": false,
-    "title": "伦敦股市2日上涨",
-    "summary": "【新华网客户端】伦敦股市2日上涨",
-    "source": "新华网客户端",
+    "title": "美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责",
+    "summary": "【DW.com】美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责",
+    "source": "DW.com",
     "date": "2026-12-03"
   }
 ]
