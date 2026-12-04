@@ -1,26 +1,17 @@
 [
   {
-    "id": "d19ab78",
+    "id": "d495b91",
     "cat": "domestic",
     "important": true,
-    "title": "河南省委书记代省长先后调研胖东来",
-    "summary": "【百度热搜】河南省委书记代省长先后调研胖东来",
-    "source": "百度热搜",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "d1a751f",
-    "cat": "domestic",
-    "important": true,
-    "title": "金正恩结束访华 挥手作别笑容满面",
-    "summary": "【百度热搜】金正恩结束访华 挥手作别笑容满面",
+    "title": "“敌人看到它得多绝望啊”",
+    "summary": "【百度热搜】“敌人看到它得多绝望啊”",
     "source": "百度热搜",
     "date": "2026-12-04"
   },
   {
     "id": "d5cc2ef",
     "cat": "domestic",
-    "important": false,
+    "important": true,
     "title": "中央八项规定重塑全党 改变中国",
     "summary": "【百度热搜】中央八项规定重塑全党 改变中国",
     "source": "百度热搜",
@@ -36,20 +27,29 @@
     "date": "2026-12-04"
   },
   {
-    "id": "d727383",
+    "id": "ddc9753",
     "cat": "domestic",
     "important": false,
-    "title": "AI引爆“千年虫2.0”",
-    "summary": "【百度热搜】AI引爆“千年虫2.0”",
+    "title": "演员刘诗诗在《人民日报》发文",
+    "summary": "【百度热搜】演员刘诗诗在《人民日报》发文",
     "source": "百度热搜",
     "date": "2026-12-04"
   },
   {
-    "id": "df9a8e9",
+    "id": "de3eea2",
     "cat": "domestic",
     "important": false,
-    "title": "槟榔行业到底怎么了",
-    "summary": "【百度热搜】槟榔行业到底怎么了",
+    "title": "蔡天凤案宣判！前夫家3人判终身监禁",
+    "summary": "【百度热搜】蔡天凤案宣判！前夫家3人判终身监禁",
+    "source": "百度热搜",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "de65364",
+    "cat": "domestic",
+    "important": false,
+    "title": "全国中小学幼儿园在校生2.2亿人",
+    "summary": "【百度热搜】全国中小学幼儿园在校生2.2亿人",
     "source": "百度热搜",
     "date": "2026-12-04"
   },
@@ -63,57 +63,57 @@
     "date": "2026-12-04"
   },
   {
-    "id": "iaae63a",
+    "id": "i387467",
     "cat": "international",
     "important": false,
-    "title": "中戏演员自曝日薪从几千降到600元",
-    "summary": "【百度热搜】中戏演员自曝日薪从几千降到600元",
+    "title": "男子对AI扬言“炸掉你总部”被AI举报",
+    "summary": "【百度热搜】男子对AI扬言“炸掉你总部”被AI举报",
     "source": "百度热搜",
     "date": "2026-12-04"
   },
   {
-    "id": "ica05d9",
+    "id": "i760837",
     "cat": "international",
     "important": false,
-    "title": "华为Mate X8开售即售罄",
-    "summary": "【百度热搜】华为Mate X8开售即售罄",
+    "title": "许家印案 进入候选名单",
+    "summary": "【百度热搜】许家印案 进入候选名单",
     "source": "百度热搜",
     "date": "2026-12-04"
   },
   {
-    "id": "if21dcc",
+    "id": "i8980d4",
     "cat": "international",
     "important": false,
-    "title": "男子吐槽翻盖垃圾桶设计反人类",
-    "summary": "【百度热搜】男子吐槽翻盖垃圾桶设计反人类",
+    "title": "诗人江一苇因病逝世 终年45岁",
+    "summary": "【百度热搜】诗人江一苇因病逝世 终年45岁",
     "source": "百度热搜",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "t3978b0",
+    "cat": "tech",
+    "important": true,
+    "title": "硅谷“平事人”：黄仁勋如何成为科技业最重要的交易撮合者",
+    "summary": "【纽约时报中文网】硅谷“平事人”：黄仁勋如何成为科技业最重要的交易撮合者",
+    "source": "纽约时报中文网",
     "date": "2026-12-04"
   },
   {
     "id": "t53d9db",
     "cat": "tech",
-    "important": true,
+    "important": false,
     "title": "法国世界报 - 在中国，人工智能“一人公司”正在迅速发展",
     "summary": "【RFI】法国世界报 - 在中国，人工智能“一人公司”正在迅速发展",
     "source": "RFI",
     "date": "2026-12-04"
   },
   {
-    "id": "t649845",
+    "id": "t5b70ee",
     "cat": "tech",
     "important": false,
-    "title": "转向国产芯片也恐跟不上，腾讯总裁称美国新规“让中国所有人都倒退了”",
-    "summary": "【DW.com】转向国产芯片也恐跟不上，腾讯总裁称美国新规“让中国所有人都倒退了”",
-    "source": "DW.com",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "t94dec8",
-    "cat": "tech",
-    "important": false,
-    "title": "从直屏改到四边微曲 但还有边框！iPhone 20外观设计曝光 网友不买账",
-    "summary": "【驱动之家】从直屏改到四边微曲 但还有边框！iPhone 20外观设计曝光 网友不买账",
-    "source": "驱动之家",
+    "title": "美媒：中国企业转向蒸馏Gemini模型 谷歌将加强防堵",
+    "summary": "【联合早报】美媒：中国企业转向蒸馏Gemini模型 谷歌将加强防堵",
+    "source": "联合早报",
     "date": "2026-12-04"
   },
   {
@@ -126,30 +126,30 @@
     "date": "2026-12-04"
   },
   {
-    "id": "f025924",
+    "id": "f55c5ac",
     "cat": "finance",
     "important": true,
-    "title": "买断式、隔夜逆回购双双放量 央行多措并举呵护流动性",
-    "summary": "【新华网客户端】买断式、隔夜逆回购双双放量 央行多措并举呵护流动性",
-    "source": "新华网客户端",
+    "title": "英伟达黄仁勋听证会手写笔记曝光：严重错误、吸取痛苦教训、更加谨慎",
+    "summary": "【IT之家】英伟达黄仁勋听证会手写笔记曝光：严重错误、吸取痛苦教训、更加谨慎",
+    "source": "IT之家",
     "date": "2026-12-04"
   },
   {
-    "id": "f1f6404",
+    "id": "f4abe78",
     "cat": "finance",
     "important": false,
-    "title": "国际油价3日显著下跌",
-    "summary": "【央广网】国际油价3日显著下跌",
-    "source": "央广网",
+    "title": "央广财经早报（12月4日）| 国际金银大涨、油价跌超3%；比特币一度跌破5.3万美元；纳指收涨",
+    "summary": "【央广财经】央广财经早报（12月4日）| 国际金银大涨、油价跌超3%；比特币一度跌破5.3万美元；纳指收涨",
+    "source": "央广财经",
     "date": "2026-12-04"
   },
   {
-    "id": "fe31c98",
+    "id": "f8ec0f7",
     "cat": "finance",
     "important": false,
-    "title": "黄仁勋出席美国参议院听证会",
-    "summary": "【ThePaper.cn】黄仁勋出席美国参议院听证会",
-    "source": "ThePaper.cn",
+    "title": "央行开展2230亿元隔夜逆回购，利率1.25%",
+    "summary": "【紫荆网】央行开展2230亿元隔夜逆回购，利率1.25%",
+    "source": "紫荆网",
     "date": "2026-12-04"
   }
 ]
