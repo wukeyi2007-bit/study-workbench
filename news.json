@@ -1,25 +1,88 @@
 [
   {
-    "id": "d007149",
+    "id": "d190423",
     "cat": "domestic",
     "important": true,
-    "title": "浙江 作业熔断机制",
-    "summary": "【百度热搜】浙江 作业熔断机制",
+    "title": "明星火锅店贤合庄成失信被执行人",
+    "summary": "【百度热搜】明星火锅店贤合庄成失信被执行人",
     "source": "百度热搜",
     "date": "2026-12-04"
   },
   {
-    "id": "d1742e1",
+    "id": "d2b49b5",
     "cat": "domestic",
     "important": true,
-    "title": "网红脆皮捏捏火了",
-    "summary": "【百度热搜】网红脆皮捏捏火了",
+    "title": "中小学幼儿园全面设置公安机关护学岗",
+    "summary": "【百度热搜】中小学幼儿园全面设置公安机关护学岗",
     "source": "百度热搜",
     "date": "2026-12-04"
   },
   {
-    "id": "d4e74e8",
+    "id": "d61e4fb",
     "cat": "domestic",
+    "important": false,
+    "title": "山不再高 路不再长",
+    "summary": "【百度热搜】山不再高 路不再长",
+    "source": "百度热搜",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "da9adaf",
+    "cat": "domestic",
+    "important": false,
+    "title": "老外吃中餐吃成了“老内”",
+    "summary": "【百度热搜】老外吃中餐吃成了“老内”",
+    "source": "百度热搜",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "db13b1d",
+    "cat": "domestic",
+    "important": false,
+    "title": "蔡天凤丈夫和继父听到裁决失声痛哭",
+    "summary": "【百度热搜】蔡天凤丈夫和继父听到裁决失声痛哭",
+    "source": "百度热搜",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "db769d7",
+    "cat": "domestic",
+    "important": false,
+    "title": "从“世界工厂”到“方案提供者”",
+    "summary": "【百度热搜】从“世界工厂”到“方案提供者”",
+    "source": "百度热搜",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "i23d818",
+    "cat": "international",
+    "important": true,
+    "title": "《没那么简单》版税16年前就入账6060万",
+    "summary": "【百度热搜】《没那么简单》版税16年前就入账6060万",
+    "source": "百度热搜",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "i7887f3",
+    "cat": "international",
+    "important": false,
+    "title": "一到睡前就忍不住想吃东西怎么办",
+    "summary": "【百度热搜】一到睡前就忍不住想吃东西怎么办",
+    "source": "百度热搜",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "id3f00e",
+    "cat": "international",
+    "important": false,
+    "title": "俄罗斯一处核中心发生严重意外",
+    "summary": "【百度热搜】俄罗斯一处核中心发生严重意外",
+    "source": "百度热搜",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "ie7fe4a",
+    "cat": "international",
     "important": false,
     "title": "未来10年 孩子要往这些方向培养",
     "summary": "【百度热搜】未来10年 孩子要往这些方向培养",
@@ -27,93 +90,30 @@
     "date": "2026-12-04"
   },
   {
-    "id": "d64d1a3",
-    "cat": "domestic",
-    "important": false,
-    "title": "誓言铮铮 重温这神圣一刻",
-    "summary": "【百度热搜】誓言铮铮 重温这神圣一刻",
-    "source": "百度热搜",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "d7d225e",
-    "cat": "domestic",
-    "important": false,
-    "title": "中国的三张“身份牌”亮了",
-    "summary": "【百度热搜】中国的三张“身份牌”亮了",
-    "source": "百度热搜",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "df95ed5",
-    "cat": "domestic",
-    "important": false,
-    "title": "降温可超20℃！多地气温大跳水",
-    "summary": "【百度热搜】降温可超20℃！多地气温大跳水",
-    "source": "百度热搜",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "i0903a8",
-    "cat": "international",
-    "important": true,
-    "title": "《两京十五日》豆瓣6.6分",
-    "summary": "【百度热搜】《两京十五日》豆瓣6.6分",
-    "source": "百度热搜",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "ia5ffd2",
-    "cat": "international",
-    "important": false,
-    "title": "中国中小学幼儿园教师1577万人",
-    "summary": "【百度热搜】中国中小学幼儿园教师1577万人",
-    "source": "百度热搜",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "idb0c77",
-    "cat": "international",
-    "important": false,
-    "title": "黄仁勋听证会遭炮轰 特朗普声援",
-    "summary": "【百度热搜】黄仁勋听证会遭炮轰 特朗普声援",
-    "source": "百度热搜",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "ieda2b9",
-    "cat": "international",
-    "important": false,
-    "title": "面膜怎么敷才最有效",
-    "summary": "【百度热搜】面膜怎么敷才最有效",
-    "source": "百度热搜",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "t3978b0",
+    "id": "t5b70ee",
     "cat": "tech",
     "important": true,
-    "title": "硅谷“平事人”：黄仁勋如何成为科技业最重要的交易撮合者",
-    "summary": "【纽约时报中文网】硅谷“平事人”：黄仁勋如何成为科技业最重要的交易撮合者",
+    "title": "美媒：中国企业转向蒸馏Gemini模型 谷歌将加强防堵",
+    "summary": "【联合早报】美媒：中国企业转向蒸馏Gemini模型 谷歌将加强防堵",
+    "source": "联合早报",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "t76fb94",
+    "cat": "tech",
+    "important": false,
+    "title": "英伟达间谍丑闻的真正警示",
+    "summary": "【纽约时报中文网】英伟达间谍丑闻的真正警示",
     "source": "纽约时报中文网",
     "date": "2026-12-04"
   },
   {
-    "id": "t53d9db",
+    "id": "t918909",
     "cat": "tech",
     "important": false,
-    "title": "法国世界报 - 在中国，人工智能“一人公司”正在迅速发展",
-    "summary": "【RFI】法国世界报 - 在中国，人工智能“一人公司”正在迅速发展",
-    "source": "RFI",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "t5b70ee",
-    "cat": "tech",
-    "important": false,
-    "title": "美媒：中国企业转向蒸馏Gemini模型 谷歌将加强防堵",
-    "summary": "【联合早报】美媒：中国企业转向蒸馏Gemini模型 谷歌将加强防堵",
-    "source": "联合早报",
+    "title": "黄仁勋质询细节曝光：称自己对Megaspeed知之甚少",
+    "summary": "【The New York Times】黄仁勋质询细节曝光：称自己对Megaspeed知之甚少",
+    "source": "The New York Times",
     "date": "2026-12-04"
   },
   {
@@ -126,21 +126,12 @@
     "date": "2026-12-04"
   },
   {
-    "id": "fcd1aba",
+    "id": "f9a4b30",
     "cat": "finance",
     "important": true,
-    "title": "马斯克声援英伟达黄仁勋，称听证会就是政客为了博眼球作秀",
-    "summary": "【IT之家】马斯克声援英伟达黄仁勋，称听证会就是政客为了博眼球作秀",
-    "source": "IT之家",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "f61b1f4",
-    "cat": "finance",
-    "important": false,
-    "title": "沪指跌1.24%，创指跌4.48%：食品饮料板块走强，两市成交2万亿元",
-    "summary": "【ThePaper.cn】沪指跌1.24%，创指跌4.48%：食品饮料板块走强，两市成交2万亿元",
-    "source": "ThePaper.cn",
+    "title": "黄仁勋公开听证 美两党议员严词质疑辉达危害国安",
+    "summary": "【DW.com】黄仁勋公开听证 美两党议员严词质疑辉达危害国安",
+    "source": "DW.com",
     "date": "2026-12-04"
   },
   {
@@ -150,6 +141,15 @@
     "title": "12月4日港股收盘：恒指跌1.17% 宁德时代领跌成分股",
     "summary": "【东方财富网】12月4日港股收盘：恒指跌1.17% 宁德时代领跌成分股",
     "source": "东方财富网",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "fe768d4",
+    "cat": "finance",
+    "important": false,
+    "title": "财联社12月4日电，标普500指数期货跌幅收窄，目前下跌0.5%。道琼斯指数期货升至日内新高，目前涨0.2%。",
+    "summary": "【财联社】财联社12月4日电，标普500指数期货跌幅收窄，目前下跌0.5%。道琼斯指数期货升至日内新高，目前涨0.2%。",
+    "source": "财联社",
     "date": "2026-12-04"
   }
 ]
