@@ -1,37 +1,37 @@
 [
   {
-    "id": "d615ea8",
+    "id": "d121cec",
     "cat": "domestic",
     "important": true,
-    "title": "北京的雪都下白了",
-    "summary": "【百度热搜】北京的雪都下白了",
+    "title": "王楚钦倒地爆冲救球",
+    "summary": "【百度热搜】王楚钦倒地爆冲救球",
+    "source": "百度热搜",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "d5e9e19",
+    "cat": "domestic",
+    "important": true,
+    "title": "孙颖莎3比0横扫张本美和",
+    "summary": "【百度热搜】孙颖莎3比0横扫张本美和",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
   {
     "id": "d624295",
     "cat": "domestic",
-    "important": true,
+    "important": false,
     "title": "暴雪天气如何防",
     "summary": "【百度热搜】暴雪天气如何防",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
   {
-    "id": "d96c5fb",
+    "id": "d9b40e5",
     "cat": "domestic",
     "important": false,
-    "title": "MH370搜寻公司签7000万美元对赌协议",
-    "summary": "【百度热搜】MH370搜寻公司签7000万美元对赌协议",
-    "source": "百度热搜",
-    "date": "2026-12-06"
-  },
-  {
-    "id": "d9b6527",
-    "cat": "domestic",
-    "important": false,
-    "title": "京东方疑接盘全球第四大电视厂",
-    "summary": "【百度热搜】京东方疑接盘全球第四大电视厂",
+    "title": "四连冠！国乒8比1力克日本",
+    "summary": "【百度热搜】四连冠！国乒8比1力克日本",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
@@ -45,47 +45,47 @@
     "date": "2026-12-06"
   },
   {
-    "id": "debe333",
+    "id": "dd54ebf",
     "cat": "domestic",
     "important": false,
-    "title": "点奶茶前方排队5266624人",
-    "summary": "【百度热搜】点奶茶前方排队5266624人",
+    "title": "北京大雪被外卖员的背影戳中了",
+    "summary": "【百度热搜】北京大雪被外卖员的背影戳中了",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
   {
-    "id": "i12cf5e",
+    "id": "i5f89c6",
     "cat": "international",
     "important": true,
-    "title": "长沙一水果摊主因颜值走红",
-    "summary": "【百度热搜】长沙一水果摊主因颜值走红",
+    "title": "36岁妈妈满头白发去墓地看望孩子",
+    "summary": "【百度热搜】36岁妈妈满头白发去墓地看望孩子",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
   {
-    "id": "i303843",
+    "id": "i777a4a",
     "cat": "international",
     "important": false,
-    "title": "故宫限定雪景壁纸上新",
-    "summary": "【百度热搜】故宫限定雪景壁纸上新",
+    "title": "斯诺克要成我们的新国球了吗",
+    "summary": "【百度热搜】斯诺克要成我们的新国球了吗",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
   {
-    "id": "i3f7bdd",
+    "id": "i7b80cc",
     "cat": "international",
     "important": false,
-    "title": "于适在深圳大学讲骑射 现场拉弓演示",
-    "summary": "【百度热搜】于适在深圳大学讲骑射 现场拉弓演示",
+    "title": "“我以后也 neng cheng wei 海军”",
+    "summary": "【百度热搜】“我以后也 neng cheng wei 海军”",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
   {
-    "id": "ibfa327",
+    "id": "i8cbd80",
     "cat": "international",
     "important": false,
-    "title": "美枪击案凶手被枪决 14名射手齐射",
-    "summary": "【百度热搜】美枪击案凶手被枪决 14名射手齐射",
+    "title": "王楚钦2比1张本智和",
+    "summary": "【百度热搜】王楚钦2比1张本智和",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
@@ -117,20 +117,20 @@
     "date": "2026-12-06"
   },
   {
-    "id": "tf35d40",
+    "id": "tf36f81",
     "cat": "tech",
     "important": false,
-    "title": "陈吉宁落马后上海两人工智能公司暂停赴港上市计划",
-    "summary": "【RFI】陈吉宁落马后上海两人工智能公司暂停赴港上市计划",
-    "source": "RFI",
+    "title": "AI人工智慧能破解数学界最大谜团，但谁有资格获得100万美元奖金呢？",
+    "summary": "【BBC】AI人工智慧能破解数学界最大谜团，但谁有资格获得100万美元奖金呢？",
+    "source": "BBC",
     "date": "2026-12-06"
   },
   {
-    "id": "f4bf89c",
+    "id": "f28fc4e",
     "cat": "finance",
     "important": true,
-    "title": "旭祥科技参展 2026 AIE 电子展，展示覆盖端、边、云四款 AI 算力设备及自研软件平台",
-    "summary": "【IT之家】旭祥科技参展 2026 AIE 电子展，展示覆盖端、边、云四款 AI 算力设备及自研软件平台",
+    "title": "摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练",
+    "summary": "【IT之家】摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练",
     "source": "IT之家",
     "date": "2026-12-06"
   },
