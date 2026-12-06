@@ -1,5 +1,14 @@
 [
   {
+    "id": "d615ea8",
+    "cat": "domestic",
+    "important": true,
+    "title": "北京的雪都下白了",
+    "summary": "【百度热搜】北京的雪都下白了",
+    "source": "百度热搜",
+    "date": "2026-12-06"
+  },
+  {
     "id": "d624295",
     "cat": "domestic",
     "important": true,
@@ -9,83 +18,74 @@
     "date": "2026-12-06"
   },
   {
+    "id": "d96c5fb",
+    "cat": "domestic",
+    "important": false,
+    "title": "MH370搜寻公司签7000万美元对赌协议",
+    "summary": "【百度热搜】MH370搜寻公司签7000万美元对赌协议",
+    "source": "百度热搜",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "d9b6527",
+    "cat": "domestic",
+    "important": false,
+    "title": "京东方疑接盘全球第四大电视厂",
+    "summary": "【百度热搜】京东方疑接盘全球第四大电视厂",
+    "source": "百度热搜",
+    "date": "2026-12-06"
+  },
+  {
     "id": "da00d89",
     "cat": "domestic",
-    "important": true,
+    "important": false,
     "title": "新质生产力加速发展",
     "summary": "【百度热搜】新质生产力加速发展",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
   {
-    "id": "da12801",
+    "id": "debe333",
     "cat": "domestic",
     "important": false,
-    "title": "公安部原副部长孟庆丰被查",
-    "summary": "【百度热搜】公安部原副部长孟庆丰被查",
+    "title": "点奶茶前方排队5266624人",
+    "summary": "【百度热搜】点奶茶前方排队5266624人",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
   {
-    "id": "de5c411",
-    "cat": "domestic",
-    "important": false,
-    "title": "国务院安委会约谈福建泉州、山西太原",
-    "summary": "【百度热搜】国务院安委会约谈福建泉州、山西太原",
-    "source": "百度热搜",
-    "date": "2026-12-06"
-  },
-  {
-    "id": "deb36a9",
-    "cat": "domestic",
-    "important": false,
-    "title": "网友晒童年旧照引共鸣：全是萌娃球",
-    "summary": "【百度热搜】网友晒童年旧照引共鸣：全是萌娃球",
-    "source": "百度热搜",
-    "date": "2026-12-06"
-  },
-  {
-    "id": "dfd3865",
-    "cat": "domestic",
-    "important": false,
-    "title": "遭袭华人厨师去世前已买回国机票",
-    "summary": "【百度热搜】遭袭华人厨师去世前已买回国机票",
-    "source": "百度热搜",
-    "date": "2026-12-06"
-  },
-  {
-    "id": "i2cac8a",
+    "id": "i12cf5e",
     "cat": "international",
     "important": true,
-    "title": "吴宜泽：世锦赛冠军、世界第一我都有了",
-    "summary": "【百度热搜】吴宜泽：世锦赛冠军、世界第一我都有了",
+    "title": "长沙一水果摊主因颜值走红",
+    "summary": "【百度热搜】长沙一水果摊主因颜值走红",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
   {
-    "id": "i4d31dc",
+    "id": "i303843",
     "cat": "international",
     "important": false,
-    "title": "故宫红墙白雪美如画",
-    "summary": "【百度热搜】故宫红墙白雪美如画",
+    "title": "故宫限定雪景壁纸上新",
+    "summary": "【百度热搜】故宫限定雪景壁纸上新",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
   {
-    "id": "if1e7a9",
+    "id": "i3f7bdd",
     "cat": "international",
     "important": false,
-    "title": "北京下雪",
-    "summary": "【百度热搜】北京下雪",
+    "title": "于适在深圳大学讲骑射 现场拉弓演示",
+    "summary": "【百度热搜】于适在深圳大学讲骑射 现场拉弓演示",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
   {
-    "id": "if480be",
+    "id": "ibfa327",
     "cat": "international",
     "important": false,
-    "title": "海军官宣：万吨大驱183舰命名为珠海舰",
-    "summary": "【百度热搜】海军官宣：万吨大驱183舰命名为珠海舰",
+    "title": "美枪击案凶手被枪决 14名射手齐射",
+    "summary": "【百度热搜】美枪击案凶手被枪决 14名射手齐射",
     "source": "百度热搜",
     "date": "2026-12-06"
   },
@@ -144,11 +144,11 @@
     "date": "2026-12-06"
   },
   {
-    "id": "fcece72",
+    "id": "fa40d14",
     "cat": "finance",
     "important": false,
-    "title": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年",
-    "summary": "【财联社】AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年",
+    "title": "09:51:57【华泰证券12月FOMC前瞻：预计将加息25bp】",
+    "summary": "【财联社】09:51:57【华泰证券12月FOMC前瞻：预计将加息25bp】",
     "source": "财联社",
     "date": "2026-12-06"
   }
