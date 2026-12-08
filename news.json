@@ -1,52 +1,70 @@
 [
   {
-    "id": "d13d34a",
+    "id": "d088939",
     "cat": "domestic",
     "important": true,
-    "title": "为时代放歌 为人民抒怀 为民族铸魂",
-    "summary": "【百度热搜】为时代放歌 为人民抒怀 为民族铸魂",
+    "title": "6组数据 看懂2026中国经济新态势",
+    "summary": "【百度热搜】6组数据 看懂2026中国经济新态势",
     "source": "百度热搜",
     "date": "2026-12-08"
   },
   {
-    "id": "d202da0",
+    "id": "d28f735",
     "cat": "domestic",
     "important": true,
-    "title": "李子柒当选省文联副主席意味着什么",
-    "summary": "【百度热搜】李子柒当选省文联副主席意味着什么",
+    "title": "珠海原市长被开除党籍：使用假身份证",
+    "summary": "【百度热搜】珠海原市长被开除党籍：使用假身份证",
     "source": "百度热搜",
     "date": "2026-12-08"
   },
   {
-    "id": "d35cbd3",
+    "id": "d6dc925",
     "cat": "domestic",
     "important": false,
-    "title": "南北最大温差已超60度",
-    "summary": "【百度热搜】南北最大温差已超60度",
+    "title": "学生盛两碗米饭被批“重大违纪”",
+    "summary": "【百度热搜】学生盛两碗米饭被批“重大违纪”",
     "source": "百度热搜",
     "date": "2026-12-08"
   },
   {
-    "id": "d84d99c",
+    "id": "d968a3b",
     "cat": "domestic",
     "important": false,
-    "title": "二〇二六中国经济高频词",
-    "summary": "【百度热搜】二〇二六中国经济高频词",
+    "title": "纽约又有2名亚裔遇袭",
+    "summary": "【百度热搜】纽约又有2名亚裔遇袭",
     "source": "百度热搜",
     "date": "2026-12-08"
   },
   {
-    "id": "d9e0f90",
+    "id": "dcec010",
     "cat": "domestic",
     "important": false,
-    "title": "智驾不再是免费午餐",
-    "summary": "【百度热搜】智驾不再是免费午餐",
+    "title": "梁杰财案12岁嫌疑人现状",
+    "summary": "【百度热搜】梁杰财案12岁嫌疑人现状",
     "source": "百度热搜",
     "date": "2026-12-08"
   },
   {
-    "id": "de42fad",
+    "id": "df8e94d",
     "cat": "domestic",
+    "important": false,
+    "title": "习近平会见波兰总理图斯克",
+    "summary": "【百度热搜】习近平会见波兰总理图斯克",
+    "source": "百度热搜",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "i506ca9",
+    "cat": "international",
+    "important": true,
+    "title": "多部门介入调查顺丰“货到付款”乱象",
+    "summary": "【百度热搜】多部门介入调查顺丰“货到付款”乱象",
+    "source": "百度热搜",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "i5c458b",
+    "cat": "international",
     "important": false,
     "title": "中方回应“已要求2027具备攻台能力”",
     "summary": "【百度热搜】中方回应“已要求2027具备攻台能力”",
@@ -54,38 +72,20 @@
     "date": "2026-12-08"
   },
   {
-    "id": "i01cece",
+    "id": "iabf516",
     "cat": "international",
-    "important": true,
-    "title": "像“保温杯”的无人机你见过吗",
-    "summary": "【百度热搜】像“保温杯”的无人机你见过吗",
+    "important": false,
+    "title": "豆瓣9.2分神剧《信号》续集播出",
+    "summary": "【百度热搜】豆瓣9.2分神剧《信号》续集播出",
     "source": "百度热搜",
     "date": "2026-12-08"
   },
   {
-    "id": "i626e66",
+    "id": "id086db",
     "cat": "international",
     "important": false,
-    "title": "伊朗：感谢俄罗斯和中国的立场",
-    "summary": "【百度热搜】伊朗：感谢俄罗斯和中国的立场",
-    "source": "百度热搜",
-    "date": "2026-12-08"
-  },
-  {
-    "id": "i9d00ec",
-    "cat": "international",
-    "important": false,
-    "title": "3.8万亿社保基金“松绑”",
-    "summary": "【百度热搜】3.8万亿社保基金“松绑”",
-    "source": "百度热搜",
-    "date": "2026-12-08"
-  },
-  {
-    "id": "ia2ebde",
-    "cat": "international",
-    "important": false,
-    "title": "内蒙古11米巨型糖葫芦树 游客随便拿",
-    "summary": "【百度热搜】内蒙古11米巨型糖葫芦树 游客随便拿",
+    "title": "退休金流向网课直播间",
+    "summary": "【百度热搜】退休金流向网课直播间",
     "source": "百度热搜",
     "date": "2026-12-08"
   },
@@ -96,6 +96,15 @@
     "title": "字节PICO发布旗舰PICO Space Pro，售价15999元，以AI重构VR内容生态",
     "summary": "【虎嗅网】字节PICO发布旗舰PICO Space Pro，售价15999元，以AI重构VR内容生态",
     "source": "虎嗅网",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "t72e00f",
+    "cat": "tech",
+    "important": false,
+    "title": "英伟达首席律师证词多次与黄仁勋矛盾",
+    "summary": "【纽约时报中文网】英伟达首席律师证词多次与黄仁勋矛盾",
+    "source": "纽约时报中文网",
     "date": "2026-12-08"
   },
   {
@@ -117,39 +126,30 @@
     "date": "2026-12-08"
   },
   {
-    "id": "tfcf7d7",
-    "cat": "tech",
-    "important": false,
-    "title": "当美联储决议撞上英伟达冲刺10-Q！市场将迎“超级星期三”？",
-    "summary": "【财联社】当美联储决议撞上英伟达冲刺10-Q！市场将迎“超级星期三”？",
-    "source": "财联社",
-    "date": "2026-12-08"
-  },
-  {
-    "id": "f23959e",
+    "id": "f1cb1c5",
     "cat": "finance",
     "important": true,
-    "title": "一财主播说| 3.4 万亿“世纪合并” 临门告吹特斯拉一夜蒸发1681 亿美元同一个马斯克为何只跌特斯拉",
-    "summary": "【第一财经】一财主播说| 3.4 万亿“世纪合并” 临门告吹特斯拉一夜蒸发1681 亿美元同一个马斯克为何只跌特斯拉",
-    "source": "第一财经",
+    "title": "央广财评｜房子、钱袋子、菜篮子：政治局会议的三处新提法",
+    "summary": "【央广财经】央广财评｜房子、钱袋子、菜篮子：政治局会议的三处新提法",
+    "source": "央广财经",
     "date": "2026-12-08"
   },
   {
-    "id": "f6c368e",
+    "id": "f7e7150",
     "cat": "finance",
     "important": false,
-    "title": "新华视点｜推动经济持续向新向优向好发展——从中央政治局会议看2027年经济工作奋进方向",
-    "summary": "【中国一带一路网】新华视点｜推动经济持续向新向优向好发展——从中央政治局会议看2027年经济工作奋进方向",
-    "source": "中国一带一路网",
+    "title": "我国将出台超400项重点消费品国标",
+    "summary": "【新华网】我国将出台超400项重点消费品国标",
+    "source": "新华网",
     "date": "2026-12-08"
   },
   {
-    "id": "f852141",
+    "id": "fed3d58",
     "cat": "finance",
     "important": false,
-    "title": "美股开启23小时交易时代，A股、港股定价逻辑生变？",
-    "summary": "【东方财富网】美股开启23小时交易时代，A股、港股定价逻辑生变？",
-    "source": "东方财富网",
+    "title": "16:10:25【香港恒生指数收涨0.9% 恒生科技指数涨1.33%】",
+    "summary": "【财联社】16:10:25【香港恒生指数收涨0.9% 恒生科技指数涨1.33%】",
+    "source": "财联社",
     "date": "2026-12-08"
   }
 ]
