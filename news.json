@@ -1,107 +1,98 @@
 [
   {
-    "id": "d089cef",
+    "id": "d10de95",
     "cat": "domestic",
     "important": true,
-    "title": "习近平对甘肃会宁地震作出重要指示",
-    "summary": "【百度热搜】习近平对甘肃会宁地震作出重要指示",
-    "source": "百度热搜",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "d0b5e4e",
-    "cat": "domestic",
-    "important": true,
-    "title": "习近平同二十国集团领导人集体合影",
-    "summary": "【百度热搜】习近平同二十国集团领导人集体合影",
-    "source": "百度热搜",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "d487fdd",
-    "cat": "domestic",
-    "important": false,
-    "title": "特朗普系红色领带亮相",
-    "summary": "【百度热搜】特朗普系红色领带亮相",
+    "title": "G20领导人晚宴特朗普亲自安排座次",
+    "summary": "【百度热搜】G20领导人晚宴特朗普亲自安排座次",
     "source": "百度热搜",
     "date": "2026-12-15"
   },
   {
     "id": "d657932",
     "cat": "domestic",
-    "important": false,
+    "important": true,
     "title": "习近平出席G20峰会并发表重要讲话",
     "summary": "【百度热搜】习近平出席G20峰会并发表重要讲话",
     "source": "百度热搜",
     "date": "2026-12-15"
   },
   {
-    "id": "d85fc6e",
+    "id": "d6e88b7",
     "cat": "domestic",
     "important": false,
-    "title": "“DeepSeek想要变成人了”",
-    "summary": "【百度热搜】“DeepSeek想要变成人了”",
+    "title": "战机飞越致敬 欢迎二十国集团领导人",
+    "summary": "【百度热搜】战机飞越致敬 欢迎二十国集团领导人",
     "source": "百度热搜",
     "date": "2026-12-15"
   },
   {
-    "id": "dcb179a",
+    "id": "d85efbb",
     "cat": "domestic",
     "important": false,
-    "title": "迈阿密迎来G20峰会时刻",
-    "summary": "【百度热搜】迈阿密迎来G20峰会时刻",
+    "title": "习近平抵达海湖庄园 特朗普夫妇迎接",
+    "summary": "【百度热搜】习近平抵达海湖庄园 特朗普夫妇迎接",
     "source": "百度热搜",
     "date": "2026-12-15"
   },
   {
-    "id": "i17dea9",
+    "id": "dc18ae3",
+    "cat": "domestic",
+    "important": false,
+    "title": "二线豪车指导价已失去参考价值",
+    "summary": "【百度热搜】二线豪车指导价已失去参考价值",
+    "source": "百度热搜",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "dcc6bf3",
+    "cat": "domestic",
+    "important": false,
+    "title": "特朗普在G20介绍习主席：我的好朋友",
+    "summary": "【百度热搜】特朗普在G20介绍习主席：我的好朋友",
+    "source": "百度热搜",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "i6d457c",
     "cat": "international",
     "important": true,
-    "title": "三方面原因加重甘肃地震人员伤亡",
-    "summary": "【百度热搜】三方面原因加重甘肃地震人员伤亡",
+    "title": "致敬风雪夜的守护者",
+    "summary": "【百度热搜】致敬风雪夜的守护者",
     "source": "百度热搜",
     "date": "2026-12-15"
   },
   {
-    "id": "i367485",
+    "id": "i7368db",
     "cat": "international",
     "important": false,
-    "title": "深圳人排队入“托”",
-    "summary": "【百度热搜】深圳人排队入“托”",
+    "title": "特朗普送的“东道主礼物”曝光",
+    "summary": "【百度热搜】特朗普送的“东道主礼物”曝光",
     "source": "百度热搜",
     "date": "2026-12-15"
   },
   {
-    "id": "i90a07e",
+    "id": "i7c5750",
     "cat": "international",
     "important": false,
-    "title": "八个维度读懂明年经济工作“施工图”",
-    "summary": "【百度热搜】八个维度读懂明年经济工作“施工图”",
+    "title": "两个最清澈的群体相遇了",
+    "summary": "【百度热搜】两个最清澈的群体相遇了",
     "source": "百度热搜",
     "date": "2026-12-15"
   },
   {
-    "id": "ie28eff",
+    "id": "if4f3db",
     "cat": "international",
     "important": false,
-    "title": "东北第一城 又迎“榜一大哥”",
-    "summary": "【百度热搜】东北第一城 又迎“榜一大哥”",
+    "title": "不是流感 这种病毒来势汹汹",
+    "summary": "【百度热搜】不是流感 这种病毒来势汹汹",
     "source": "百度热搜",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "t2730c8",
-    "cat": "tech",
-    "important": true,
-    "title": "烧掉30亿Token，网友用GPT-6.3 Astra花24小时复原圆明园",
-    "summary": "【凤凰网科技】烧掉30亿Token，网友用GPT-6.3 Astra花24小时复原圆明园",
-    "source": "凤凰网科技",
     "date": "2026-12-15"
   },
   {
     "id": "t3de273",
     "cat": "tech",
-    "important": false,
+    "important": true,
     "title": "中国科技业者用GPT新模型20分钟生成类《王者荣耀》游戏",
     "summary": "【联合早报】中国科技业者用GPT新模型20分钟生成类《王者荣耀》游戏",
     "source": "联合早报",
@@ -126,30 +117,39 @@
     "date": "2026-12-15"
   },
   {
-    "id": "f290748",
+    "id": "te2d37a",
+    "cat": "tech",
+    "important": false,
+    "title": "超市银行接连中招，澳总理找来三大AI巨头",
+    "summary": "【观察者网】超市银行接连中招，澳总理找来三大AI巨头",
+    "source": "观察者网",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "fb4a3ca",
     "cat": "finance",
     "important": true,
-    "title": "抖音餐饮门店评分规则升级，好店不只靠好评",
-    "summary": "【36氪】抖音餐饮门店评分规则升级，好店不只靠好评",
-    "source": "36氪",
+    "title": "山东省委常委会召开扩大会议传达学习中央经济工作会议精神",
+    "summary": "【山东省工业和信息化厅】山东省委常委会召开扩大会议传达学习中央经济工作会议精神",
+    "source": "山东省工业和信息化厅",
     "date": "2026-12-15"
   },
   {
-    "id": "f7ee946",
+    "id": "fd89e99",
     "cat": "finance",
     "important": false,
-    "title": "AI摧毁数学一间屋，但数学还有一个宇宙",
-    "summary": "【36氪】AI摧毁数学一间屋，但数学还有一个宇宙",
-    "source": "36氪",
+    "title": "人民币兑美元中间价报6.7066，较上日调低9点",
+    "summary": "【国际金融报】人民币兑美元中间价报6.7066，较上日调低9点",
+    "source": "国际金融报",
     "date": "2026-12-15"
   },
   {
-    "id": "fd0073b",
+    "id": "fdcab93",
     "cat": "finance",
     "important": false,
-    "title": "科氪 | 全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
-    "summary": "【36氪】科氪 | 全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
-    "source": "36氪",
+    "title": "央行将开展5000亿元买断式逆回购操作",
+    "summary": "【21财经】央行将开展5000亿元买断式逆回购操作",
+    "source": "21财经",
     "date": "2026-12-15"
   }
 ]
