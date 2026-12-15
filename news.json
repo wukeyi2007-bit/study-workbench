@@ -72,20 +72,20 @@
     "date": "2026-12-16"
   },
   {
-    "id": "i621f56",
-    "cat": "international",
-    "important": false,
-    "title": "六大行集体发声",
-    "summary": "【百度热搜】六大行集体发声",
-    "source": "百度热搜",
-    "date": "2026-12-16"
-  },
-  {
     "id": "i7840e2",
     "cat": "international",
     "important": false,
     "title": "G20会场上的这个细节 寓意十分深远",
     "summary": "【百度热搜】G20会场上的这个细节 寓意十分深远",
+    "source": "百度热搜",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "i8df240",
+    "cat": "international",
+    "important": false,
+    "title": "花80元打车只送2瓶水暗藏猫腻",
+    "summary": "【百度热搜】花80元打车只送2瓶水暗藏猫腻",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
@@ -126,30 +126,30 @@
     "date": "2026-12-16"
   },
   {
-    "id": "f98445d",
+    "id": "f09d600",
     "cat": "finance",
     "important": true,
-    "title": "鸿蒙智行问界新 M7 旗舰 SUV 上市 1 小时大定突破 5800 台，售价 28.98 万元起",
-    "summary": "【IT之家】鸿蒙智行问界新 M7 旗舰 SUV 上市 1 小时大定突破 5800 台，售价 28.98 万元起",
-    "source": "IT之家",
+    "title": "对话开源社区魔搭：不止做中国的Hugging Face",
+    "summary": "【36氪】对话开源社区魔搭：不止做中国的Hugging Face",
+    "source": "36氪",
     "date": "2026-12-16"
   },
   {
-    "id": "f9ac586",
+    "id": "f148090",
     "cat": "finance",
     "important": false,
-    "title": "伦敦股市15日下跌",
-    "summary": "【新华网】伦敦股市15日下跌",
-    "source": "新华网",
+    "title": "腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
+    "summary": "【36氪】腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
+    "source": "36氪",
     "date": "2026-12-16"
   },
   {
-    "id": "fd87a69",
+    "id": "f1b7f41",
     "cat": "finance",
     "important": false,
-    "title": "海光信息谈国产算力新挑战：训练能力、生态与安全缺一不可",
-    "summary": "【ThePaper.cn】海光信息谈国产算力新挑战：训练能力、生态与安全缺一不可",
-    "source": "ThePaper.cn",
+    "title": "AI原生公司长啥样？他们造了个Agent，也造了一种新公司",
+    "summary": "【36氪】AI原生公司长啥样？他们造了个Agent，也造了一种新公司",
+    "source": "36氪",
     "date": "2026-12-16"
   }
 ]
