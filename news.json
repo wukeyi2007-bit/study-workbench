@@ -54,18 +54,9 @@
     "date": "2026-12-16"
   },
   {
-    "id": "i088b58",
-    "cat": "international",
-    "important": true,
-    "title": "“中国最神秘的高铁”",
-    "summary": "【百度热搜】“中国最神秘的高铁”",
-    "source": "百度热搜",
-    "date": "2026-12-16"
-  },
-  {
     "id": "i0e35f8",
     "cat": "international",
-    "important": false,
+    "important": true,
     "title": "2026年贺岁档票房破8亿元",
     "summary": "【百度热搜】2026年贺岁档票房破8亿元",
     "source": "百度热搜",
@@ -77,6 +68,15 @@
     "important": false,
     "title": "各方物资持续运抵会宁地震灾区",
     "summary": "【百度热搜】各方物资持续运抵会宁地震灾区",
+    "source": "百度热搜",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "i621f56",
+    "cat": "international",
+    "important": false,
+    "title": "六大行集体发声",
+    "summary": "【百度热搜】六大行集体发声",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
@@ -126,29 +126,29 @@
     "date": "2026-12-16"
   },
   {
-    "id": "fe4d9c9",
+    "id": "f98445d",
     "cat": "finance",
     "important": true,
-    "title": "中央经济工作会议释放重磅信号 人工智能与就业影响成关注焦点",
-    "summary": "【IT之家】中央经济工作会议释放重磅信号 人工智能与就业影响成关注焦点",
+    "title": "鸿蒙智行问界新 M7 旗舰 SUV 上市 1 小时大定突破 5800 台，售价 28.98 万元起",
+    "summary": "【IT之家】鸿蒙智行问界新 M7 旗舰 SUV 上市 1 小时大定突破 5800 台，售价 28.98 万元起",
     "source": "IT之家",
     "date": "2026-12-16"
   },
   {
-    "id": "f1afcbc",
+    "id": "f9ac586",
     "cat": "finance",
     "important": false,
-    "title": "中央经济工作会议释放关键信号！银华基金：关注四条投资线索",
-    "summary": "【21财经】中央经济工作会议释放关键信号！银华基金：关注四条投资线索",
-    "source": "21财经",
+    "title": "伦敦股市15日下跌",
+    "summary": "【新华网】伦敦股市15日下跌",
+    "source": "新华网",
     "date": "2026-12-16"
   },
   {
-    "id": "fb28904",
+    "id": "fd87a69",
     "cat": "finance",
     "important": false,
-    "title": "风口游牧者贾跃亭：放弃造车，再赌机器人",
-    "summary": "【ThePaper.cn】风口游牧者贾跃亭：放弃造车，再赌机器人",
+    "title": "海光信息谈国产算力新挑战：训练能力、生态与安全缺一不可",
+    "summary": "【ThePaper.cn】海光信息谈国产算力新挑战：训练能力、生态与安全缺一不可",
     "source": "ThePaper.cn",
     "date": "2026-12-16"
   }
