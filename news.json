@@ -1,19 +1,19 @@
 [
   {
-    "id": "d3c6ee5",
+    "id": "d27085c",
     "cat": "domestic",
     "important": true,
-    "title": "新国标充电宝卖到400元",
-    "summary": "【百度热搜】新国标充电宝卖到400元",
+    "title": "刷新历史：武汉这场雪65年来同期最大",
+    "summary": "【百度热搜】刷新历史：武汉这场雪65年来同期最大",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
   {
-    "id": "d93fa6e",
+    "id": "d34a7cf",
     "cat": "domestic",
     "important": true,
-    "title": "从深圳到迈阿密",
-    "summary": "【百度热搜】从深圳到迈阿密",
+    "title": "霍启刚办讲座谈“红果短剧”",
+    "summary": "【百度热搜】霍启刚办讲座谈“红果短剧”",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
@@ -36,20 +36,20 @@
     "date": "2026-12-16"
   },
   {
-    "id": "de4dafe",
+    "id": "dd841d4",
     "cat": "domestic",
     "important": false,
-    "title": "在南方小区用上24小时暖气是什么体验",
-    "summary": "【百度热搜】在南方小区用上24小时暖气是什么体验",
+    "title": "习近平继续出席G20峰会",
+    "summary": "【百度热搜】习近平继续出席G20峰会",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
   {
-    "id": "debcfe2",
+    "id": "de787c1",
     "cat": "domestic",
     "important": false,
-    "title": "特朗普迎候习近平主席",
-    "summary": "【百度热搜】特朗普迎候习近平主席",
+    "title": "多位政要晒与习主席“同框照”",
+    "summary": "【百度热搜】多位政要晒与习主席“同框照”",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
@@ -72,20 +72,20 @@
     "date": "2026-12-16"
   },
   {
-    "id": "ib0b039",
+    "id": "i63237b",
     "cat": "international",
     "important": false,
-    "title": "新规落地半月 为什么电视机还有广告",
-    "summary": "【百度热搜】新规落地半月 为什么电视机还有广告",
+    "title": "AI让碎纸机变得不堪一击",
+    "summary": "【百度热搜】AI让碎纸机变得不堪一击",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
   {
-    "id": "ib7bfe5",
+    "id": "i764f12",
     "cat": "international",
     "important": false,
-    "title": "浙江“贵妇羊驼”坐房车赴河北看病",
-    "summary": "【百度热搜】浙江“贵妇羊驼”坐房车赴河北看病",
+    "title": "靳东：拍影视剧为了解决生计问题",
+    "summary": "【百度热搜】靳东：拍影视剧为了解决生计问题",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
@@ -108,12 +108,12 @@
     "date": "2026-12-16"
   },
   {
-    "id": "t92289a",
+    "id": "tcf03ff",
     "cat": "tech",
     "important": false,
-    "title": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线",
-    "summary": "【36Kr】谷歌0元硬刚OpenAI，Gemini个人智能体免费上线",
-    "source": "36Kr",
+    "title": "Nvidia黄仁勋风波：晶片业竞争对手寻求蚕食市场份额",
+    "summary": "【BBC】Nvidia黄仁勋风波：晶片业竞争对手寻求蚕食市场份额",
+    "source": "BBC",
     "date": "2026-12-16"
   },
   {
@@ -126,21 +126,12 @@
     "date": "2026-12-16"
   },
   {
-    "id": "f701dec",
+    "id": "fa37f3e",
     "cat": "finance",
     "important": true,
-    "title": "AI建设与利率前景不明 欧洲三大股市收低",
-    "summary": "【RFI】AI建设与利率前景不明 欧洲三大股市收低",
+    "title": "Fed官员估2027年将再次升息",
+    "summary": "【RFI】Fed官员估2027年将再次升息",
     "source": "RFI",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "fa4e783",
-    "cat": "finance",
-    "important": false,
-    "title": "美联储威廉姆斯：美联储的行动及市场对其预期已明显收紧金融环境",
-    "summary": "【国际金融报】美联储威廉姆斯：美联储的行动及市场对其预期已明显收紧金融环境",
-    "source": "国际金融报",
     "date": "2026-12-16"
   },
   {
@@ -148,8 +139,17 @@
     "cat": "finance",
     "important": false,
     "title": "国际油价15日下跌",
-    "summary": "【新华网】国际油价15日下跌",
-    "source": "新华网",
+    "summary": "【凤凰网】国际油价15日下跌",
+    "source": "凤凰网",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "fc060db",
+    "cat": "finance",
+    "important": false,
+    "title": "解读中央经济工作会议|平安证券陈骁：经济政策力度不减，为资本市场注入信心",
+    "summary": "【央广网】解读中央经济工作会议|平安证券陈骁：经济政策力度不减，为资本市场注入信心",
+    "source": "央广网",
     "date": "2026-12-16"
   }
 ]
