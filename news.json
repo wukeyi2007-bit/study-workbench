@@ -1,37 +1,28 @@
 [
   {
-    "id": "d020791",
+    "id": "d3c6ee5",
     "cat": "domestic",
     "important": true,
-    "title": "普京：俄罗斯已准备好实现和平",
-    "summary": "【百度热搜】普京：俄罗斯已准备好实现和平",
-    "source": "百度热搜",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "d728cde",
-    "cat": "domestic",
-    "important": true,
-    "title": "新疆塔克拉玛干沙漠下雪了",
-    "summary": "【百度热搜】新疆塔克拉玛干沙漠下雪了",
+    "title": "新国标充电宝卖到400元",
+    "summary": "【百度热搜】新国标充电宝卖到400元",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
   {
     "id": "d93fa6e",
     "cat": "domestic",
-    "important": false,
+    "important": true,
     "title": "从深圳到迈阿密",
     "summary": "【百度热搜】从深圳到迈阿密",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
   {
-    "id": "da1edb2",
+    "id": "db10868",
     "cat": "domestic",
     "important": false,
-    "title": "习近平出席G20峰会第二阶段会议",
-    "summary": "【百度热搜】习近平出席G20峰会第二阶段会议",
+    "title": "习近平同特朗普举行会晤",
+    "summary": "【百度热搜】习近平同特朗普举行会晤",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
@@ -45,63 +36,63 @@
     "date": "2026-12-16"
   },
   {
-    "id": "dffff4f",
+    "id": "de4dafe",
     "cat": "domestic",
     "important": false,
-    "title": "宇树科技：拟用35亿闲置资金理财",
-    "summary": "【百度热搜】宇树科技：拟用35亿闲置资金理财",
+    "title": "在南方小区用上24小时暖气是什么体验",
+    "summary": "【百度热搜】在南方小区用上24小时暖气是什么体验",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
   {
-    "id": "i0e35f8",
-    "cat": "international",
-    "important": true,
-    "title": "2026年贺岁档票房破8亿元",
-    "summary": "【百度热搜】2026年贺岁档票房破8亿元",
+    "id": "debcfe2",
+    "cat": "domestic",
+    "important": false,
+    "title": "特朗普迎候习近平主席",
+    "summary": "【百度热搜】特朗普迎候习近平主席",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
   {
     "id": "i3785e4",
     "cat": "international",
-    "important": false,
+    "important": true,
     "title": "各方物资持续运抵会宁地震灾区",
     "summary": "【百度热搜】各方物资持续运抵会宁地震灾区",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
   {
-    "id": "i7840e2",
+    "id": "i5313c8",
     "cat": "international",
     "important": false,
-    "title": "G20会场上的这个细节 寓意十分深远",
-    "summary": "【百度热搜】G20会场上的这个细节 寓意十分深远",
+    "title": "-30℃露天市场 商户一站就是一天",
+    "summary": "【百度热搜】-30℃露天市场 商户一站就是一天",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
   {
-    "id": "i8df240",
+    "id": "ib0b039",
     "cat": "international",
     "important": false,
-    "title": "花80元打车只送2瓶水暗藏猫腻",
-    "summary": "【百度热搜】花80元打车只送2瓶水暗藏猫腻",
+    "title": "新规落地半月 为什么电视机还有广告",
+    "summary": "【百度热搜】新规落地半月 为什么电视机还有广告",
     "source": "百度热搜",
     "date": "2026-12-16"
   },
   {
-    "id": "td5cce8",
-    "cat": "tech",
-    "important": true,
-    "title": "刚刚，ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
-    "summary": "【36氪】刚刚，ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
-    "source": "36氪",
+    "id": "ib7bfe5",
+    "cat": "international",
+    "important": false,
+    "title": "浙江“贵妇羊驼”坐房车赴河北看病",
+    "summary": "【百度热搜】浙江“贵妇羊驼”坐房车赴河北看病",
+    "source": "百度热搜",
     "date": "2026-12-16"
   },
   {
     "id": "t60d723",
     "cat": "tech",
-    "important": false,
+    "important": true,
     "title": "陈吉宁落马之谜：《华尔街日报》指与上海AI路线有关，学者称原因难以确定",
     "summary": "【DW.com】陈吉宁落马之谜：《华尔街日报》指与上海AI路线有关，学者称原因难以确定",
     "source": "DW.com",
@@ -117,6 +108,15 @@
     "date": "2026-12-16"
   },
   {
+    "id": "t92289a",
+    "cat": "tech",
+    "important": false,
+    "title": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线",
+    "summary": "【36Kr】谷歌0元硬刚OpenAI，Gemini个人智能体免费上线",
+    "source": "36Kr",
+    "date": "2026-12-16"
+  },
+  {
     "id": "tf96a53",
     "cat": "tech",
     "important": false,
@@ -126,30 +126,30 @@
     "date": "2026-12-16"
   },
   {
-    "id": "f09d600",
+    "id": "f701dec",
     "cat": "finance",
     "important": true,
-    "title": "对话开源社区魔搭：不止做中国的Hugging Face",
-    "summary": "【36氪】对话开源社区魔搭：不止做中国的Hugging Face",
-    "source": "36氪",
+    "title": "AI建设与利率前景不明 欧洲三大股市收低",
+    "summary": "【RFI】AI建设与利率前景不明 欧洲三大股市收低",
+    "source": "RFI",
     "date": "2026-12-16"
   },
   {
-    "id": "f148090",
+    "id": "fa4e783",
     "cat": "finance",
     "important": false,
-    "title": "腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
-    "summary": "【36氪】腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
-    "source": "36氪",
+    "title": "美联储威廉姆斯：美联储的行动及市场对其预期已明显收紧金融环境",
+    "summary": "【国际金融报】美联储威廉姆斯：美联储的行动及市场对其预期已明显收紧金融环境",
+    "source": "国际金融报",
     "date": "2026-12-16"
   },
   {
-    "id": "f1b7f41",
+    "id": "fb90c99",
     "cat": "finance",
     "important": false,
-    "title": "AI原生公司长啥样？他们造了个Agent，也造了一种新公司",
-    "summary": "【36氪】AI原生公司长啥样？他们造了个Agent，也造了一种新公司",
-    "source": "36氪",
+    "title": "国际油价15日下跌",
+    "summary": "【新华网】国际油价15日下跌",
+    "source": "新华网",
     "date": "2026-12-16"
   }
 ]
