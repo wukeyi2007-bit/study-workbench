@@ -9,71 +9,26 @@
     "date": "2026-12-20"
   },
   {
-    "id": "d1f31e9",
+    "id": "d41dc65",
     "cat": "domestic",
     "important": true,
-    "title": "一组数据感受中国经济稳健前行的底气",
-    "summary": "【百度热搜】一组数据感受中国经济稳健前行的底气",
+    "title": "“河南最爱发钱老板”回应避税质疑",
+    "summary": "【百度热搜】“河南最爱发钱老板”回应避税质疑",
     "source": "百度热搜",
     "date": "2026-12-20"
   },
   {
-    "id": "d21f59f",
+    "id": "d5555e8",
     "cat": "domestic",
     "important": false,
-    "title": "勇立潮头共扬帆",
-    "summary": "【百度热搜】勇立潮头共扬帆",
+    "title": "天越冷越好吃 这些南方水果正应季",
+    "summary": "【百度热搜】天越冷越好吃 这些南方水果正应季",
     "source": "百度热搜",
     "date": "2026-12-20"
   },
   {
-    "id": "d2a594c",
+    "id": "da39357",
     "cat": "domestic",
-    "important": false,
-    "title": "考研数学",
-    "summary": "【百度热搜】考研数学",
-    "source": "百度热搜",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "d705e4c",
-    "cat": "domestic",
-    "important": false,
-    "title": "为什么有些食品不再标生产日期",
-    "summary": "【百度热搜】为什么有些食品不再标生产日期",
-    "source": "百度热搜",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "dc0e51c",
-    "cat": "domestic",
-    "important": false,
-    "title": "特朗普明确表示台湾是中国的一部分",
-    "summary": "【百度热搜】特朗普明确表示台湾是中国的一部分",
-    "source": "百度热搜",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "i2b099d",
-    "cat": "international",
-    "important": true,
-    "title": "沈阳保洁大叔深眼窝遗传母亲",
-    "summary": "【百度热搜】沈阳保洁大叔深眼窝遗传母亲",
-    "source": "百度热搜",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "i35e7b6",
-    "cat": "international",
-    "important": false,
-    "title": "白岩松谈疑似病猪肉流向市场",
-    "summary": "【百度热搜】白岩松谈疑似病猪肉流向市场",
-    "source": "百度热搜",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "i4283e9",
-    "cat": "international",
     "important": false,
     "title": "女子坐绿皮车劝阻吸烟被列车长驳回",
     "summary": "【百度热搜】女子坐绿皮车劝阻吸烟被列车长驳回",
@@ -81,21 +36,75 @@
     "date": "2026-12-20"
   },
   {
-    "id": "ib8b147",
-    "cat": "international",
+    "id": "dece6c3",
+    "cat": "domestic",
     "important": false,
-    "title": "冬天穿袜子睡觉好处让人意想不到",
-    "summary": "【百度热搜】冬天穿袜子睡觉好处让人意想不到",
+    "title": "大国元首外交 跨山越海再谱新篇",
+    "summary": "【百度热搜】大国元首外交 跨山越海再谱新篇",
     "source": "百度热搜",
     "date": "2026-12-20"
   },
   {
-    "id": "t547f09",
+    "id": "df6ff28",
+    "cat": "domestic",
+    "important": false,
+    "title": "全球农产品出口商青睐中国大市场",
+    "summary": "【百度热搜】全球农产品出口商青睐中国大市场",
+    "source": "百度热搜",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "i132bcc",
+    "cat": "international",
+    "important": true,
+    "title": "养老金明年将适当提高",
+    "summary": "【百度热搜】养老金明年将适当提高",
+    "source": "百度热搜",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "i3ccbb5",
+    "cat": "international",
+    "important": false,
+    "title": "为什么有些食品不再标生产日期",
+    "summary": "【百度热搜】为什么有些食品不再标生产日期",
+    "source": "百度热搜",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "i40e5ac",
+    "cat": "international",
+    "important": false,
+    "title": "《复联5》 信息过载",
+    "summary": "【百度热搜】《复联5》 信息过载",
+    "source": "百度热搜",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "ibe3afd",
+    "cat": "international",
+    "important": false,
+    "title": "这种能“助眠”的水果 正在大量上市",
+    "summary": "【百度热搜】这种能“助眠”的水果 正在大量上市",
+    "source": "百度热搜",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "t048715",
     "cat": "tech",
     "important": true,
-    "title": "IPC大涨27% AMD Zen6处理器销量28年初正式超越Zen5",
-    "summary": "【驱动之家】IPC大涨27% AMD Zen6处理器销量28年初正式超越Zen5",
-    "source": "驱动之家",
+    "title": "2026年，Agent的死亡名单",
+    "summary": "【36氪】2026年，Agent的死亡名单",
+    "source": "36氪",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "t7ac6c3",
+    "cat": "tech",
+    "important": false,
+    "title": "今天起，Claude要把电脑上的输入法送走了",
+    "summary": "【36氪】今天起，Claude要把电脑上的输入法送走了",
+    "source": "36氪",
     "date": "2026-12-20"
   },
   {
@@ -108,48 +117,39 @@
     "date": "2026-12-20"
   },
   {
-    "id": "teea580",
+    "id": "t9c2bce",
     "cat": "tech",
     "important": false,
-    "title": "借力中国开源模型，法国AI独苗叫板DeepSeek",
-    "summary": "【观察者网】借力中国开源模型，法国AI独苗叫板DeepSeek",
-    "source": "观察者网",
+    "title": "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
+    "summary": "【纽约时报中文网】“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
+    "source": "纽约时报中文网",
     "date": "2026-12-20"
   },
   {
-    "id": "tfd7536",
-    "cat": "tech",
-    "important": false,
-    "title": "又一轮显卡涨价潮来临",
-    "summary": "【驱动之家】又一轮显卡涨价潮来临",
-    "source": "驱动之家",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "f48d1dd",
+    "id": "fcf845d",
     "cat": "finance",
     "important": true,
-    "title": "早安河南丨美丽河南建设“十五五”规划出炉/河南省“十五五”现代化应急体系建设规划发布/河南拟新增3家制造业创新中心",
-    "summary": "【新浪财经_金融信息服务商】早安河南丨美丽河南建设“十五五”规划出炉/河南省“十五五”现代化应急体系建设规划发布/河南拟新增3家制造业创新中心",
-    "source": "新浪财经_金融信息服务商",
+    "title": "IT早报 1220：尊界刹车踏板调查结果出炉三大车型全部召回；顺丰同城回应王自如订单遭掉包；微软确认推进Win11 优化；27.88 万元起新蔚来ET5T 发布",
+    "summary": "【IT之家】IT早报 1220：尊界刹车踏板调查结果出炉三大车型全部召回；顺丰同城回应王自如订单遭掉包；微软确认推进Win11 优化；27.88 万元起新蔚来ET5T 发布",
+    "source": "IT之家",
     "date": "2026-12-20"
   },
   {
-    "id": "fa60ea7",
+    "id": "f2cbeca",
     "cat": "finance",
     "important": false,
-    "title": "韩文秀：要扎实有序化解地方政府债务风险",
-    "summary": "【证券时报】韩文秀：要扎实有序化解地方政府债务风险",
-    "source": "证券时报",
+    "title": "美在内蒙古｜草原之上 算力奔流",
+    "summary": "【中国青年网】美在内蒙古｜草原之上 算力奔流",
+    "source": "中国青年网",
     "date": "2026-12-20"
   },
   {
-    "id": "fdf1060",
+    "id": "fa8ed87",
     "cat": "finance",
     "important": false,
-    "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
-    "summary": "【求是】三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
-    "source": "求是",
+    "title": "韩文秀：把实施扩大内需和就业优先摆在突出位置",
+    "summary": "【ThePaper.cn】韩文秀：把实施扩大内需和就业优先摆在突出位置",
+    "source": "ThePaper.cn",
     "date": "2026-12-20"
   }
 ]
