@@ -1,91 +1,91 @@
 [
   {
-    "id": "d159e8c",
+    "id": "d25efb8",
     "cat": "domestic",
     "important": true,
-    "title": "一系列重大工程项目迎关键节点",
-    "summary": "【百度热搜】一系列重大工程项目迎关键节点",
+    "title": "全国最能生娃省份排名来了",
+    "summary": "【百度热搜】全国最能生娃省份排名来了",
     "source": "百度热搜",
     "date": "2026-12-25"
   },
   {
-    "id": "d3ba17c",
+    "id": "d361518",
     "cat": "domestic",
     "important": true,
-    "title": "演员陈龙受伤 妻子：已是今年第5次",
-    "summary": "【百度热搜】演员陈龙受伤 妻子：已是今年第5次",
+    "title": "中共中央政治局召开民主生活会",
+    "summary": "【百度热搜】中共中央政治局召开民主生活会",
     "source": "百度热搜",
     "date": "2026-12-25"
   },
   {
-    "id": "d7622c0",
+    "id": "d645b90",
     "cat": "domestic",
     "important": false,
-    "title": "机器人在俄罗斯铲雪铲到一半跑了",
-    "summary": "【百度热搜】机器人在俄罗斯铲雪铲到一半跑了",
+    "title": "油价降了 暴跌的燃油车销量会反弹吗",
+    "summary": "【百度热搜】油价降了 暴跌的燃油车销量会反弹吗",
     "source": "百度热搜",
     "date": "2026-12-25"
   },
   {
-    "id": "d872991",
+    "id": "d814a57",
     "cat": "domestic",
     "important": false,
-    "title": "外交部：若美芯片法案生效 中方必反制",
-    "summary": "【百度热搜】外交部：若美芯片法案生效 中方必反制",
+    "title": "中国不得不防！韩国已发出警报",
+    "summary": "【百度热搜】中国不得不防！韩国已发出警报",
     "source": "百度热搜",
     "date": "2026-12-25"
   },
   {
-    "id": "d990d2a",
+    "id": "d924741",
     "cat": "domestic",
     "important": false,
-    "title": "近观2026 自立自强",
-    "summary": "【百度热搜】近观2026 自立自强",
+    "title": "明年 国家的钱这样花",
+    "summary": "【百度热搜】明年 国家的钱这样花",
     "source": "百度热搜",
     "date": "2026-12-25"
   },
   {
-    "id": "dd6e604",
+    "id": "d9c3ed0",
     "cat": "domestic",
     "important": false,
-    "title": "央视起底“社保挂靠代缴”",
-    "summary": "【百度热搜】央视起底“社保挂靠代缴”",
+    "title": "事关股市 央行最新发声",
+    "summary": "【百度热搜】事关股市 央行最新发声",
     "source": "百度热搜",
     "date": "2026-12-25"
   },
   {
-    "id": "i0847c0",
+    "id": "i1ae369",
     "cat": "international",
     "important": true,
-    "title": "六部新剧密集定档 央视开年大剧压阵",
-    "summary": "【百度热搜】六部新剧密集定档 央视开年大剧压阵",
+    "title": "马斯克：明年AI将几乎全方面超越人类",
+    "summary": "【百度热搜】马斯克：明年AI将几乎全方面超越人类",
     "source": "百度热搜",
     "date": "2026-12-25"
   },
   {
-    "id": "i241f70",
+    "id": "i322be3",
     "cat": "international",
     "important": false,
-    "title": "剧版《哈利波特》首播热议",
-    "summary": "【百度热搜】剧版《哈利波特》首播热议",
+    "title": "85岁的罗文姬仍是韩剧一线",
+    "summary": "【百度热搜】85岁的罗文姬仍是韩剧一线",
     "source": "百度热搜",
     "date": "2026-12-25"
   },
   {
-    "id": "i80696c",
+    "id": "i81e8c7",
     "cat": "international",
     "important": false,
-    "title": "王兴兴出资9.999万 成立新合伙企业",
-    "summary": "【百度热搜】王兴兴出资9.999万 成立新合伙企业",
+    "title": "剧版《哈利波特》来了！网友吵翻",
+    "summary": "【百度热搜】剧版《哈利波特》来了！网友吵翻",
     "source": "百度热搜",
     "date": "2026-12-25"
   },
   {
-    "id": "ifb5ff3",
+    "id": "idfd946",
     "cat": "international",
     "important": false,
-    "title": "中通快递被约谈",
-    "summary": "【百度热搜】中通快递被约谈",
+    "title": "冯巩不再担任民革中央副主席",
+    "summary": "【百度热搜】冯巩不再担任民革中央副主席",
     "source": "百度热搜",
     "date": "2026-12-25"
   },
@@ -96,15 +96,6 @@
     "title": "10个月自然减员近70万，马斯克：日本正走向衰亡",
     "summary": "【观察者网】10个月自然减员近70万，马斯克：日本正走向衰亡",
     "source": "观察者网",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "t48dba3",
-    "cat": "tech",
-    "important": false,
-    "title": "上线仅九个月 腾讯版“龙虾”QClaw正式停运",
-    "summary": "【联合早报】上线仅九个月 腾讯版“龙虾”QClaw正式停运",
-    "source": "联合早报",
     "date": "2026-12-25"
   },
   {
@@ -126,30 +117,39 @@
     "date": "2026-12-25"
   },
   {
-    "id": "f67a38a",
+    "id": "teabda7",
+    "cat": "tech",
+    "important": false,
+    "title": "字节大模型原负责人吴永辉据报将离职返回硅谷",
+    "summary": "【联合早报】字节大模型原负责人吴永辉据报将离职返回硅谷",
+    "source": "联合早报",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "f9660a9",
     "cat": "finance",
     "important": true,
-    "title": "特朗普称将签署芯片出口管制法案，外交部回应",
-    "summary": "【ThePaper.cn】特朗普称将签署芯片出口管制法案，外交部回应",
-    "source": "ThePaper.cn",
+    "title": "17 个 AI 整出 71 对婚戒！OpenAI 放出 AI 结婚实录：办中式婚礼、搓仙侠世界、请人类吃席",
+    "summary": "【IT之家】17 个 AI 整出 71 对婚戒！OpenAI 放出 AI 结婚实录：办中式婚礼、搓仙侠世界、请人类吃席",
+    "source": "IT之家",
     "date": "2026-12-25"
   },
   {
-    "id": "f934578",
+    "id": "fef5bd1",
     "cat": "finance",
     "important": false,
-    "title": "日本2027年度预算案防卫费猛增至逾13万亿日元",
-    "summary": "【共同网】日本2027年度预算案防卫费猛增至逾13万亿日元",
-    "source": "共同网",
+    "title": "日本防卫预算连续15年创新高 鼓吹“新型作战方式”",
+    "summary": "【央视网】日本防卫预算连续15年创新高 鼓吹“新型作战方式”",
+    "source": "央视网",
     "date": "2026-12-25"
   },
   {
-    "id": "fc003bf",
+    "id": "ff13d73",
     "cat": "finance",
     "important": false,
-    "title": "OpenAI智能体自办集体婚礼还训练“女儿”，实验因安全漏洞被叫停",
-    "summary": "【凤凰网】OpenAI智能体自办集体婚礼还训练“女儿”，实验因安全漏洞被叫停",
-    "source": "凤凰网",
+    "title": "特朗普称将签署芯片出口管制法案，中方警告反制，贸易休战稳得住吗？",
+    "summary": "【DW.com】特朗普称将签署芯片出口管制法案，中方警告反制，贸易休战稳得住吗？",
+    "source": "DW.com",
     "date": "2026-12-25"
   }
 ]
