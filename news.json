@@ -1,5 +1,14 @@
 [
   {
+    "id": "d036c28",
+    "cat": "domestic",
+    "important": true,
+    "title": "2026“向东看” 世界看到了什么",
+    "summary": "【百度热搜】2026“向东看” 世界看到了什么",
+    "source": "百度热搜",
+    "date": "2026-12-29"
+  },
+  {
     "id": "d398934",
     "cat": "domestic",
     "important": true,
@@ -9,29 +18,11 @@
     "date": "2026-12-29"
   },
   {
-    "id": "d4618a1",
-    "cat": "domestic",
-    "important": true,
-    "title": "中国将长期成为各国可靠的合作伙伴",
-    "summary": "【百度热搜】中国将长期成为各国可靠的合作伙伴",
-    "source": "百度热搜",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "d474df8",
+    "id": "d568d41",
     "cat": "domestic",
     "important": false,
-    "title": "全球多国银行连环失守",
-    "summary": "【百度热搜】全球多国银行连环失守",
-    "source": "百度热搜",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "d66efcf",
-    "cat": "domestic",
-    "important": false,
-    "title": "国务院国资委：将加大回购增持力度",
-    "summary": "【百度热搜】国务院国资委：将加大回购增持力度",
+    "title": "多家央国企股价跌入1元区 国资委出手",
+    "summary": "【百度热搜】多家央国企股价跌入1元区 国资委出手",
     "source": "百度热搜",
     "date": "2026-12-29"
   },
@@ -45,111 +36,120 @@
     "date": "2026-12-29"
   },
   {
-    "id": "dffcad1",
+    "id": "dc87a77",
     "cat": "domestic",
     "important": false,
-    "title": "受贿1.96亿余元 倪强被判死缓",
-    "summary": "【百度热搜】受贿1.96亿余元 倪强被判死缓",
+    "title": "国家免费“健身课”来了",
+    "summary": "【百度热搜】国家免费“健身课”来了",
     "source": "百度热搜",
     "date": "2026-12-29"
   },
   {
-    "id": "i299acf",
-    "cat": "international",
-    "important": true,
+    "id": "de5082f",
+    "cat": "domestic",
+    "important": false,
     "title": "劳尔·卡斯特罗：宁愿死也不愿被活捉",
     "summary": "【百度热搜】劳尔·卡斯特罗：宁愿死也不愿被活捉",
     "source": "百度热搜",
     "date": "2026-12-29"
   },
   {
-    "id": "i348781",
+    "id": "i0879f4",
     "cat": "international",
-    "important": false,
-    "title": "大爷开“支付宝”超市：本人就叫这名",
-    "summary": "【百度热搜】大爷开“支付宝”超市：本人就叫这名",
+    "important": true,
+    "title": "年轻人开始在洗浴中心跨年了",
+    "summary": "【百度热搜】年轻人开始在洗浴中心跨年了",
     "source": "百度热搜",
     "date": "2026-12-29"
   },
   {
-    "id": "ibcbaa9",
+    "id": "i295e3c",
     "cat": "international",
     "important": false,
-    "title": "鲁比奥被传唤",
-    "summary": "【百度热搜】鲁比奥被传唤",
+    "title": "古巴现存军事力量规模曝光",
+    "summary": "【百度热搜】古巴现存军事力量规模曝光",
     "source": "百度热搜",
     "date": "2026-12-29"
   },
   {
-    "id": "ie9072c",
+    "id": "i5af664",
     "cat": "international",
     "important": false,
-    "title": "“小孩姐”陈妤颉成年了",
-    "summary": "【百度热搜】“小孩姐”陈妤颉成年了",
+    "title": "明星没活干 普通人为何不共情",
+    "summary": "【百度热搜】明星没活干 普通人为何不共情",
     "source": "百度热搜",
     "date": "2026-12-29"
   },
   {
-    "id": "t25e509",
+    "id": "ie2707a",
+    "cat": "international",
+    "important": false,
+    "title": "普京同古巴国家主席通话",
+    "summary": "【百度热搜】普京同古巴国家主席通话",
+    "source": "百度热搜",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "t36e8d0",
     "cat": "tech",
     "important": true,
-    "title": "昇帆科技：完成全球首款商业航天可重复展收柔性太阳翼在轨试验",
-    "summary": "【IT之家】昇帆科技：完成全球首款商业航天可重复展收柔性太阳翼在轨试验",
-    "source": "IT之家",
+    "title": "DeepSeek又崩了！三大服务突发异常 官方紧急修复 本月第9次故障",
+    "summary": "【新浪财经】DeepSeek又崩了！三大服务突发异常 官方紧急修复 本月第9次故障",
+    "source": "新浪财经",
     "date": "2026-12-29"
   },
   {
-    "id": "t37e3ae",
+    "id": "t0efafe",
     "cat": "tech",
     "important": false,
-    "title": "第三方安卓启动器 Lawnchair 16 Beta 1 发布：引入谷歌 Material 3 Expressive 设计语言、为折叠屏 / 大屏平板改善界面适",
-    "summary": "【IT之家】第三方安卓启动器 Lawnchair 16 Beta 1 发布：引入谷歌 Material 3 Expressive 设计语言、为折叠屏 / 大屏平板改善界面适",
-    "source": "IT之家",
+    "title": "特朗普称不会签署人工智能芯片管制法案",
+    "summary": "【纽约时报中文网】特朗普称不会签署人工智能芯片管制法案",
+    "source": "纽约时报中文网",
     "date": "2026-12-29"
   },
   {
-    "id": "tcb3cf4",
+    "id": "t1d1144",
     "cat": "tech",
     "important": false,
+    "title": "马斯克太豪横了，梭哈1.6万亿拿下英伟达",
+    "summary": "【凤凰网】马斯克太豪横了，梭哈1.6万亿拿下英伟达",
+    "source": "凤凰网",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "tf1be7b",
+    "cat": "tech",
+    "important": false,
+    "title": "间谍、幌子公司和走私：中国如何窃取台湾芯片技术",
+    "summary": "【纽约时报中文网】间谍、幌子公司和走私：中国如何窃取台湾芯片技术",
+    "source": "纽约时报中文网",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "f7cb4e3",
+    "cat": "finance",
+    "important": true,
     "title": "2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入补贴范围",
     "summary": "【IT之家】2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入补贴范围",
     "source": "IT之家",
     "date": "2026-12-29"
   },
   {
-    "id": "te7b303",
-    "cat": "tech",
+    "id": "f7aca24",
+    "cat": "finance",
     "important": false,
-    "title": "衡港高铁开通运营：衡水北至黄骅港站最快 1 小时 41 分钟可达",
-    "summary": "【IT之家】衡港高铁开通运营：衡水北至黄骅港站最快 1 小时 41 分钟可达",
-    "source": "IT之家",
+    "title": "国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%",
+    "summary": "【央视网】国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%",
+    "source": "央视网",
     "date": "2026-12-29"
   },
   {
-    "id": "f88a480",
-    "cat": "finance",
-    "important": true,
-    "title": "专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么",
-    "summary": "【36氪】专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么",
-    "source": "36氪",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "fcba256",
+    "id": "f9b4c82",
     "cat": "finance",
     "important": false,
-    "title": "神舞科技跨地域群体同步脑电超扫描系统正式发售",
-    "summary": "【36氪】神舞科技跨地域群体同步脑电超扫描系统正式发售",
-    "source": "36氪",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "feb4aab",
-    "cat": "finance",
-    "important": false,
-    "title": "图灵奖得主萨顿的学生创立RL基模公司，赛砥英科完成千万级美元融资｜智能涌现首发",
-    "summary": "【36氪】图灵奖得主萨顿的学生创立RL基模公司，赛砥英科完成千万级美元融资｜智能涌现首发",
-    "source": "36氪",
+    "title": "全球央行买黄金开始挑价格了 从“市价扫货”转向“逢低挂单”",
+    "summary": "【中华网新闻】全球央行买黄金开始挑价格了 从“市价扫货”转向“逢低挂单”",
+    "source": "中华网新闻",
     "date": "2026-12-29"
   }
 ]
