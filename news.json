@@ -9,29 +9,20 @@
     "date": "2027-01-02"
   },
   {
-    "id": "d3f9216",
+    "id": "d443aaf",
     "cat": "domestic",
     "important": true,
-    "title": "韦东奕7年一剑论文差点被AI抢发",
-    "summary": "【百度热搜】韦东奕7年一剑论文差点被AI抢发",
+    "title": "英媒称伊朗最高领袖未在袭击中身亡",
+    "summary": "【百度热搜】英媒称伊朗最高领袖未在袭击中身亡",
     "source": "百度热搜",
     "date": "2027-01-02"
   },
   {
-    "id": "d495575",
+    "id": "d4b165e",
     "cat": "domestic",
     "important": false,
-    "title": "伊朗发动猛烈反击",
-    "summary": "【百度热搜】伊朗发动猛烈反击",
-    "source": "百度热搜",
-    "date": "2027-01-02"
-  },
-  {
-    "id": "d4b03d3",
-    "cat": "domestic",
-    "important": false,
-    "title": "91岁老人谈长寿：身体好是吃出来的",
-    "summary": "【百度热搜】91岁老人谈长寿：身体好是吃出来的",
+    "title": "中方回应美以再次打击伊朗",
+    "summary": "【百度热搜】中方回应美以再次打击伊朗",
     "source": "百度热搜",
     "date": "2027-01-02"
   },
@@ -45,75 +36,75 @@
     "date": "2027-01-02"
   },
   {
-    "id": "d6cac5b",
+    "id": "dbdc00d",
     "cat": "domestic",
     "important": false,
-    "title": "伊朗最高领袖社媒账号更新动态",
-    "summary": "【百度热搜】伊朗最高领袖社媒账号更新动态",
+    "title": "法医刘良谈被悬赏：大不了一条命给他",
+    "summary": "【百度热搜】法医刘良谈被悬赏：大不了一条命给他",
     "source": "百度热搜",
     "date": "2027-01-02"
   },
   {
-    "id": "i11f338",
+    "id": "df2e3e5",
+    "cat": "domestic",
+    "important": false,
+    "title": "以媒称伊朗最高领袖已遇袭身亡",
+    "summary": "【百度热搜】以媒称伊朗最高领袖已遇袭身亡",
+    "source": "百度热搜",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "i17ce8b",
     "cat": "international",
     "important": true,
-    "title": "中方回应美以再次打击伊朗",
-    "summary": "【百度热搜】中方回应美以再次打击伊朗",
+    "title": "伊朗：纳坦兹核设施再次遭袭",
+    "summary": "【百度热搜】伊朗：纳坦兹核设施再次遭袭",
     "source": "百度热搜",
     "date": "2027-01-02"
   },
   {
-    "id": "i1f568b",
+    "id": "i1963be",
     "cat": "international",
     "important": false,
-    "title": "以军确认对伊朗最高领导人实施打击",
-    "summary": "【百度热搜】以军确认对伊朗最高领导人实施打击",
+    "title": "知情人士：美国传话伊朗不要报复",
+    "summary": "【百度热搜】知情人士：美国传话伊朗不要报复",
     "source": "百度热搜",
     "date": "2027-01-02"
   },
   {
-    "id": "i48fd8c",
+    "id": "ie417e6",
     "cat": "international",
     "important": false,
-    "title": "女子未婚生女被村里停发集体分红",
-    "summary": "【百度热搜】女子未婚生女被村里停发集体分红",
+    "title": "加油站送彩票 有车主中了770万",
+    "summary": "【百度热搜】加油站送彩票 有车主中了770万",
     "source": "百度热搜",
     "date": "2027-01-02"
   },
   {
-    "id": "if999cc",
+    "id": "ief1642",
     "cat": "international",
     "important": false,
-    "title": "8200元始祖鸟冲锋衣被炒至1万6",
-    "summary": "【百度热搜】8200元始祖鸟冲锋衣被炒至1万6",
+    "title": "火锅食材涮几秒就吃？小心寄生虫",
+    "summary": "【百度热搜】火锅食材涮几秒就吃？小心寄生虫",
     "source": "百度热搜",
-    "date": "2027-01-02"
-  },
-  {
-    "id": "t86e2ca",
-    "cat": "tech",
-    "important": true,
-    "title": "特朗普证实：美国动用导弹、航空力量和无人机，对伊朗发动袭击，规模实属罕见",
-    "summary": "【新浪新闻】特朗普证实：美国动用导弹、航空力量和无人机，对伊朗发动袭击，规模实属罕见",
-    "source": "新浪新闻",
     "date": "2027-01-02"
   },
   {
     "id": "t104a4a",
     "cat": "tech",
-    "important": false,
+    "important": true,
     "title": "马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
     "summary": "【纽约时报中文网】马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
     "source": "纽约时报中文网",
     "date": "2027-01-02"
   },
   {
-    "id": "t42c35e",
+    "id": "t55bf2c",
     "cat": "tech",
     "important": false,
-    "title": "腾讯新年寄语：让所有核心业务站在AI革命最前线",
-    "summary": "【联合早报】腾讯新年寄语：让所有核心业务站在AI革命最前线",
-    "source": "联合早报",
+    "title": "主持人演员观众皆为AI？安徽卫视跨年晚会引热议",
+    "summary": "【观察者网】主持人演员观众皆为AI？安徽卫视跨年晚会引热议",
+    "source": "观察者网",
     "date": "2027-01-02"
   },
   {
@@ -126,21 +117,30 @@
     "date": "2027-01-02"
   },
   {
-    "id": "f00840c",
-    "cat": "finance",
-    "important": true,
-    "title": "新能源乘用车、皮卡可享补贴！黑龙江2027年汽车以旧换新政策启动",
-    "summary": "【ThePaper.cn】新能源乘用车、皮卡可享补贴！黑龙江2027年汽车以旧换新政策启动",
-    "source": "ThePaper.cn",
+    "id": "tfcbfea",
+    "cat": "tech",
+    "important": false,
+    "title": "法国世界报：中国这一消息像一惊雷 震动全球",
+    "summary": "【焦点新闻】法国世界报：中国这一消息像一惊雷 震动全球",
+    "source": "焦点新闻",
     "date": "2027-01-02"
   },
   {
-    "id": "f67af58",
+    "id": "f587b9a",
+    "cat": "finance",
+    "important": true,
+    "title": "Grok 5 首批3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大10 倍内测规模，Epic CEO 称其比谷歌Gemini 4 N",
+    "summary": "【IT之家】Grok 5 首批3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大10 倍内测规模，Epic CEO 称其比谷歌Gemini 4 N",
+    "source": "IT之家",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "f06e59a",
     "cat": "finance",
     "important": false,
-    "title": "布伦特原油期货暗盘涨超5%",
-    "summary": "【凤凰网】布伦特原油期货暗盘涨超5%",
-    "source": "凤凰网",
+    "title": "屠富全：高位减持和低阶回购的艺术",
+    "summary": "【乌有之乡网刊】屠富全：高位减持和低阶回购的艺术",
+    "source": "乌有之乡网刊",
     "date": "2027-01-02"
   },
   {
